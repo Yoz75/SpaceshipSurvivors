@@ -132,7 +132,7 @@ GameObject:
   - component: {fileID: 39350048}
   m_Layer: 7
   m_Name: RightGun
-  m_TagString: Untagged
+  m_TagString: PlayerBlasters
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -888,7 +888,7 @@ GameObject:
   - component: {fileID: 654977553}
   m_Layer: 7
   m_Name: LeftGun
-  m_TagString: Untagged
+  m_TagString: PlayerBlasters
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1338,7 +1338,7 @@ MonoBehaviour:
     - Weight_: 8000
       Item: {fileID: 11400000, guid: 9e6d201c7b3bce64d8e62609c9305733, type: 2}
     - Weight_: 5000
-      Item: {fileID: 11400000, guid: 9e6d201c7b3bce64d8e62609c9305733, type: 2}
+      Item: {fileID: 11400000, guid: bb0a3fc3cc41f8641ad25d9bca6f3922, type: 2}
   PlayerXP: {fileID: 1765748642}
 --- !u!1 &1107229748
 GameObject:
@@ -3128,10 +3128,10 @@ MonoBehaviour:
   OnDied_:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1765748640}
-        m_TargetAssemblyTypeName: SpS.Destroyable, Assembly-CSharp
-        m_MethodName: Destroy
-        m_Mode: 1
+      - m_Target: {fileID: 683620855}
+        m_TargetAssemblyTypeName: CSC.GameState, com.yoz75.csc
+        m_MethodName: Lose
+        m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -3188,7 +3188,37 @@ MonoBehaviour:
       EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
     - Weight_: 650
       EnemyPrefab: {fileID: 7293539173352176049, guid: 3dbb4abfefa1b884ca5c33ff01ee0505, type: 3}
+    - Weight_: 200
+      EnemyPrefab: {fileID: 7293539173352176049, guid: 3b730b2b8638ee544a1bbfe30cd8baa1, type: 3}
+    - Weight_: 150
+      EnemyPrefab: {fileID: 7293539173352176049, guid: 90495d344704e8b408c068acc3b3a085, type: 3}
     SpawnCooldown: 5
+    StageTime: 20
+  - Enemies:
+    - Weight_: 250
+      EnemyPrefab: {fileID: 5841290379217031081, guid: 7a35fefd4385a154289208b88b29aae4, type: 3}
+    - Weight_: 650
+      EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
+    - Weight_: 500
+      EnemyPrefab: {fileID: 7293539173352176049, guid: 3dbb4abfefa1b884ca5c33ff01ee0505, type: 3}
+    - Weight_: 500
+      EnemyPrefab: {fileID: 7293539173352176049, guid: 3b730b2b8638ee544a1bbfe30cd8baa1, type: 3}
+    - Weight_: 350
+      EnemyPrefab: {fileID: 7293539173352176049, guid: 90495d344704e8b408c068acc3b3a085, type: 3}
+    SpawnCooldown: 4
+    StageTime: 20
+  - Enemies:
+    - Weight_: 250
+      EnemyPrefab: {fileID: 5841290379217031081, guid: 7a35fefd4385a154289208b88b29aae4, type: 3}
+    - Weight_: 650
+      EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
+    - Weight_: 500
+      EnemyPrefab: {fileID: 7293539173352176049, guid: 3dbb4abfefa1b884ca5c33ff01ee0505, type: 3}
+    - Weight_: 500
+      EnemyPrefab: {fileID: 7293539173352176049, guid: 3b730b2b8638ee544a1bbfe30cd8baa1, type: 3}
+    - Weight_: 350
+      EnemyPrefab: {fileID: 7293539173352176049, guid: 90495d344704e8b408c068acc3b3a085, type: 3}
+    SpawnCooldown: 3
     StageTime: 20
 --- !u!114 &1765748642
 MonoBehaviour:
@@ -3253,7 +3283,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  ExperiencePerLevel: 1e0000002d0000005000000078000000
+  ExperiencePerLevel: 1e0000002d0000005000000078000000b40000000e0100009501000060020000
 --- !u!1 &1891809410
 GameObject:
   m_ObjectHideFlags: 0
@@ -3842,13 +3872,13 @@ AudioLowPassFilter:
   m_GameObject: {fileID: 2142455103}
   m_Enabled: 0
   serializedVersion: 3
-  m_LowpassResonanceQ: 1
+  m_LowpassResonanceQ: 2
   lowpassLevelCustomCurve:
     serializedVersion: 2
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0.020009095
+      value: 0.026830377
       inSlope: 0
       outSlope: 0
       tangentMode: 0

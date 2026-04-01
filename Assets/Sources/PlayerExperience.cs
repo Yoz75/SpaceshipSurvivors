@@ -31,7 +31,7 @@ namespace SpS
             if(Score >= ExperiencePerLevel[CurrentLevel])
             {
                 Score = 0;
-                CurrentLevel++;
+                if(CurrentLevel + 1 < ExperiencePerLevel.Count) CurrentLevel++;
                 LevelIncreased.Invoke();
             }
         }

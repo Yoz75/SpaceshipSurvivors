@@ -7,5 +7,6 @@ namespace SpS
     public class PlayerAttackerProps : Props
     {
         public float Cooldown;
+        public float Damage;
     }
 }

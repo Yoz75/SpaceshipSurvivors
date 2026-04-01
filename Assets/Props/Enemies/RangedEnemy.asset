@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 292e7e4d17c93de449cd0e01ac6ed23a, type: 3}
   m_Name: RangedEnemy
   m_EditorClassIdentifier: Assembly-CSharp::SpS.EnemyProps
-  AttackCooldown: 3
+  AttackCooldown: 4
   AttackDamage: 25
   MovementSpeed: 3

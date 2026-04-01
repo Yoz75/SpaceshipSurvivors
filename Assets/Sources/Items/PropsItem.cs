@@ -1,5 +1,4 @@
-using CSC;
-using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace SpS
@@ -11,17 +10,25 @@ namespace SpS
         public float PlayerDamage;
         public float PlayerHeal, PlayerMaxHPIncrease;
 
-        private const string PlayerTag = "Player";
+        private const string PlayerTag = "Player", PlayerBlastersTag = "PlayerBlasters";
         private PlayerMover PlayerMover;
-        private PrefabCreator PlayerBulletCreators;
+        private List<BulletAttack> PlayerBlasters;
         private Health PlayerHealth;
 
         public override void OnSelected()
         {
             PlayerMover = GameObject.FindGameObjectWithTag(PlayerTag).GetComponent<PlayerMover>();
             PlayerHealth = GameObject.FindGameObjectWithTag(PlayerTag).GetComponent<Health>();
+            
+            var blasters = GameObject.FindGameObjectsWithTag(PlayerBlastersTag);
+            foreach(var blaster in blasters)
+            {
+                PlayerBlasters.Add(blaster.GetComponent<BulletAttack>());
+            }
+
             UpdateMovementProps();
             UpdatePlayerHealth();
+            UpdatePlayerDamage();
         }
 
         private void UpdateMovementProps()

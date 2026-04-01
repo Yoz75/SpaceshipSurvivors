@@ -37,7 +37,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -5.6227417, y: -2.0322247, z: 0}
-  m_LocalScale: {x: 1.6, y: 1.6, z: 1.6}
+  m_LocalScale: {x: 1.3, y: 1.3, z: 1.3}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -136,7 +136,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.56774795
+  m_Radius: 0.48
 --- !u!50 &5034753172418104281
 Rigidbody2D:
   serializedVersion: 5
@@ -268,7 +268,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 307620b798949a64aa28f312f70598d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpS.PrefabCreator
-  Prefab: {fileID: 2465153828764287918, guid: 89e8fbf247b481f49b10ac83c10c9e70, type: 3}
+  Prefab: {fileID: 2465153828764287918, guid: ad9ccff734e73cd43ab30f1617564e36, type: 3}
 --- !u!114 &8229282731306209062
 MonoBehaviour:
   m_ObjectHideFlags: 0

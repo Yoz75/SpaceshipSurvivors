@@ -1,6 +1,7 @@
 using CSC;
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 namespace SpS.UI
@@ -32,11 +33,23 @@ namespace SpS.UI
 
         public void ChooseRandomItemsForPanels()
         {
-            var index = PlayerXP.CurrentLevel >= ItemsPerXPLevel.Count ? ItemsPerXPLevel.Count - 1 : PlayerXP.CurrentLevel;
+            var poolIndex = PlayerXP.CurrentLevel >= ItemsPerXPLevel.Count ? ItemsPerXPLevel.Count - 1 : PlayerXP.CurrentLevel;
+
+            WeightedItem[] items = new WeightedItem[Panels.Count];
+            int panelIndex = 0;
+
             foreach(var panel in Panels)
             {
-                var weightedItem = WeightedSelect<List<WeightedItem>, WeightedItem>.SelectRandom(ItemsPerXPLevel[index].Items);
+                WeightedItem weightedItem = default;
+
+                do
+                {
+                    weightedItem = WeightedSelect<List<WeightedItem>, WeightedItem>.SelectRandom(ItemsPerXPLevel[poolIndex].Items);
+                } while(items.Contains(weightedItem));
+
+                items[panelIndex] = weightedItem;
                 panel.SetItem(weightedItem.Item);
+                panelIndex++;
             }
         }
 

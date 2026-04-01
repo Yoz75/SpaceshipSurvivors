@@ -13,3 +13,4 @@ MonoBehaviour:
   m_Name: PlayerAttackerProps
   m_EditorClassIdentifier: Assembly-CSharp::SpS.PlayerAttackProps
   Cooldown: 0.5
+  Damage: 50

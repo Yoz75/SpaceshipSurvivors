@@ -9,7 +9,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 74467d408a8b07f45aea784b27abedd2, type: 3}
-  m_Name: PlayerAttackProps
-  m_EditorClassIdentifier: Assembly-CSharp::SpS.AttackProps
-  AttackRange: 0
+  m_Script: {fileID: 11500000, guid: 4928e6bac76f1c44089410a3d380e8ee, type: 3}
+  m_Name: PowerfullRangedEnemyHealth
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.HealthProps
+  MaxHealth: 300
+  InitHealth: 300

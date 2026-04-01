@@ -17,7 +17,7 @@ MonoBehaviour:
   Description: Maintenance of your spaceship. Increases your movement speed and your
     rotation speed. Heals you by 10HP
   PlayerSpeed: 0.5
-  PlayerRotationSpeed: 0.25
+  PlayerRotationSpeed: 0.2
   PlayerDamage: 0
   PlayerHeal: 10
   PlayerMaxHPIncrease: 0

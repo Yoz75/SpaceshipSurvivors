@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 826ac0b5346912f4d8d6b32d88b7735f, type: 3}
   m_Name: PlayerMovementSettings
   m_EditorClassIdentifier: Assembly-CSharp::SpS.PlayerMovementSettings
-  RotationSpeed: 0.35
+  RotationSpeed: 0.45
   MovementSpeed: 3
