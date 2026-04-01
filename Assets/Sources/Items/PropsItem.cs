@@ -9,7 +9,7 @@ namespace SpS
     {
         public float PlayerSpeed, PlayerRotationSpeed;
         public float PlayerDamage;
-        public float PlayerHeal;
+        public float PlayerHeal, PlayerMaxHPIncrease;
 
         private const string PlayerTag = "Player";
         private PlayerMover PlayerMover;
@@ -17,8 +17,8 @@ namespace SpS
 
         public override void OnSelected()
         {
-            PlayerMover ??= GameObject.FindGameObjectWithTag(PlayerTag).GetComponent<PlayerMover>();
-            PlayerHealth ??= GameObject.FindGameObjectWithTag(PlayerTag).GetComponent<Health>();
+            PlayerMover = GameObject.FindGameObjectWithTag(PlayerTag).GetComponent<PlayerMover>();
+            PlayerHealth = GameObject.FindGameObjectWithTag(PlayerTag).GetComponent<Health>();
             UpdateMovementProps();
             UpdatePlayerHealth();
         }
@@ -34,6 +34,9 @@ namespace SpS
         private void UpdatePlayerHealth()
         {
             PlayerHealth.Heal(PlayerHeal);
+
+            var newMaxHealth = PlayerHealth.Value + PlayerMaxHPIncrease;
+            PlayerHealth.SetMaxHP(newMaxHealth);
         }
     }
 }

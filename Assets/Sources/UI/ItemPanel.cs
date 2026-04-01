@@ -13,11 +13,6 @@ namespace SpS.UI
 
         private Item SelectedItem;
 
-        public void AddOnSelected(UnityAction onSelected)
-        {
-            SelectButton.onClick.AddListener(onSelected);
-        }
-
         public void SelectMe()
         {
             SelectedItem.OnSelected();

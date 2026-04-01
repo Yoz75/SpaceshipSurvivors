@@ -21,6 +21,11 @@ namespace SpS
 
         public float MaxValue => Props.MaxHealth;
 
+        public void SetMaxHP(float hp)
+        {
+            Props.MaxHealth = hp;
+        }
+
         public void DealDamage(float damage)
         {
             Value -= damage;
