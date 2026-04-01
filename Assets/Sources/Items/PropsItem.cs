@@ -13,6 +13,7 @@ namespace SpS
 
         private const string PlayerTag = "Player";
         private PlayerMover PlayerMover;
+        private PrefabCreator PlayerBulletCreators;
         private Health PlayerHealth;
 
         public override void OnSelected()
@@ -37,6 +38,11 @@ namespace SpS
 
             var newMaxHealth = PlayerHealth.Value + PlayerMaxHPIncrease;
             PlayerHealth.SetMaxHP(newMaxHealth);
+        }
+
+        private void UpdatePlayerDamage()
+        {
+
         }
     }
 }

@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace SpS
 {
-    public class RangedAttack : Attack
+    public class BulletAttack : Attack
     {
         [SerializeField] private GameObject BulletPrefab;
 
@@ -11,6 +11,9 @@ namespace SpS
             var bullet = Instantiate(BulletPrefab);
             bullet.transform.position = transform.position;
             bullet.transform.rotation = transform.rotation;
+
+            var bulletProps = bullet.GetComponent<Bullet>().GetProps();
+            bulletProps.Damage = damage;
 
             return true;
         }
@@ -22,7 +25,7 @@ namespace SpS
             {
                 if(hit.collider.gameObject == health.gameObject)
                 {
-                    return true;
+                    return true; 
                 }
             }
 
