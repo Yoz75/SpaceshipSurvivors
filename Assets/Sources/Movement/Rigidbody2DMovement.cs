@@ -1,3 +1,4 @@
+using CSC;
 using UnityEngine;
 
 namespace SpS
@@ -12,8 +13,22 @@ namespace SpS
         private Rigidbody2D Rigidbody;
         private float MaximalSpeed = float.PositiveInfinity;
 
+        private bool IsPaused;
+
         private void Start()
         {
+            GameState.Instance.StateChanged += (state) =>
+            {
+                if(state == State.Pause)
+                {
+                    IsPaused = true;
+                }
+                else
+                {
+                    IsPaused = false;
+                }
+            };
+
             Rigidbody = GetComponent<Rigidbody2D>();
             Rigidbody.gravityScale = 0;
         }
@@ -29,6 +44,11 @@ namespace SpS
             Vector2 force = new Vector2(xImpulse, yImpulse);
 
             Rigidbody.AddRelativeForce(force);
+        }
+
+        private void Update()
+        {
+            if(IsPaused) Rigidbody.linearVelocity = Vector2.zero;
         }
     }
 }

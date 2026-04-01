@@ -4,25 +4,36 @@ using UnityEngine;
 
 namespace SpS
 {
-    public class PropsItem : Item, IPropsHolder<ItemProps>
+    [CreateAssetMenu(menuName = "SpS/Props/Items/StatsItem")]
+    public class PropsItem : Item
     {
-        [SerializeField] protected ItemProps Props;
+        public float PlayerSpeed, PlayerRotationSpeed;
+        public float PlayerDamage;
+        public float PlayerHeal;
 
+        private const string PlayerTag = "Player";
         private PlayerMover PlayerMover;
-
-        public ItemProps GetProps()
-        {
-            return Props;
-        }
-
-        public Props GetRawProps()
-        {
-            return Props;
-        }
+        private Health PlayerHealth;
 
         public override void OnSelected()
         {
-            
+            PlayerMover ??= GameObject.FindGameObjectWithTag(PlayerTag).GetComponent<PlayerMover>();
+            PlayerHealth ??= GameObject.FindGameObjectWithTag(PlayerTag).GetComponent<Health>();
+            UpdateMovementProps();
+            UpdatePlayerHealth();
+        }
+
+        private void UpdateMovementProps()
+        {
+            PlayerMovementSettings movementSettings = PlayerMover.GetProps();
+
+            movementSettings.MovementSpeed += PlayerSpeed;
+            movementSettings.RotationSpeed += PlayerRotationSpeed;
+        }
+
+        private void UpdatePlayerHealth()
+        {
+            PlayerHealth.Heal(PlayerHeal);
         }
     }
 }

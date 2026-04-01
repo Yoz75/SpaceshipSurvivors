@@ -19,8 +19,22 @@ namespace SpS
         private float MaximalSpeed = 3;
         private float RotationSpeed = 1;
 
+        private bool IsPaused;
+
         private void Start()
         {
+            GameState.Instance.StateChanged += (state) =>
+            {
+                if(state == State.Pause)
+                {
+                    IsPaused = true;
+                }
+                else
+                {
+                    IsPaused = false;
+                }
+            };
+
             Rotation = GetComponent<Rigidbody2DRotation>();
             Movement = GetComponent<Rigidbody2DMovement>();
             Rotation ??= gameObject.AddComponent<Rigidbody2DRotation>();
@@ -29,6 +43,7 @@ namespace SpS
 
         private void FixedUpdate()
         {
+            if(IsPaused) return;
             Movement.SetMaximalSpeed(MaximalSpeed);
 
             float  moveAction = RotateInputAction.action.ReadValue<float>();

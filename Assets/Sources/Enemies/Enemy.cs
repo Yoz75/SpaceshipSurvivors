@@ -28,6 +28,7 @@ namespace SpS
                     IsPaused = false;
                 }
             };
+
             StartCoroutine(AttackCoroutine());
         }
 
@@ -35,6 +36,8 @@ namespace SpS
         {
             while(true)
             {
+                while(IsPaused) yield return null;
+
                 Attack.TryAttack(Props.AttackDamage);
                 yield return new WaitForSeconds(Props.AttackCooldown);
             }
@@ -42,6 +45,7 @@ namespace SpS
 
         private void Update()
         {
+            if(IsPaused) return;
             Movement.Move(Props.MovementSpeed, Props.MovementSpeed);         
         }
     }

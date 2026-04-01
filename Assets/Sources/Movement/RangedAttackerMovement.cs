@@ -1,3 +1,4 @@
+using CSC;
 using UnityEngine;
 
 namespace SpS
@@ -10,8 +11,22 @@ namespace SpS
         private Transform Target;
         private Rigidbody2D Rigidbody;
 
+        private bool IsPaused;
+
         private void Start()
         {
+            GameState.Instance.StateChanged += (state) =>
+            {
+                if(state == State.Pause)
+                {
+                    IsPaused = true;
+                }
+                else
+                {
+                    IsPaused = false;
+                }
+            };
+
             Rigidbody = GetComponent<Rigidbody2D>();
             Target = GameObject.FindGameObjectWithTag(TargetTag).GetComponent<Transform>();
         }
@@ -45,7 +60,7 @@ namespace SpS
 
         private void Update()
         {
-            
+            if(IsPaused) Rigidbody.linearVelocity = Vector2.zero;
         }
 
         public override void SetMaximalSpeed(float speed)

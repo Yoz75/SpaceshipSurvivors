@@ -4,7 +4,6 @@ using UnityEngine;
 
 namespace SpS
 {
-    [Serializable]
     public abstract class Item : ScriptableObject
     {
         public Sprite Thumbnail;

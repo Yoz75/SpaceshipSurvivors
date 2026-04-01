@@ -13,14 +13,38 @@ namespace SpS
         private Rigidbody2D Rigidbody;
         private const int DeathRaysCount = 24;
 
+        private bool IsPaused;
+
         private void Start()
         {
+            GameState.Instance.StateChanged += (state) =>
+            {
+                if(state == State.Pause)
+                {
+                    IsPaused = true;
+                }
+                else if(state == State.Defeat)
+                {
+                    Destroy(gameObject);
+                }
+                else
+                {
+                    IsPaused = false;
+                }
+            };
+
             Rigidbody = GetComponent<Rigidbody2D>();
             StartCoroutine(DieCoroutine());
         }
 
         private void Update()
         {
+            if(IsPaused)
+            {
+                Rigidbody.linearVelocity = Vector2.zero;
+                return;
+            }
+
             Rigidbody.linearVelocity = transform.up * Props.Speed;            
         }
 

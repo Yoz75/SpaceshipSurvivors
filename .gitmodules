@@ -1,0 +1,3 @@
+[submodule "Assets/Sources/commonscriptscollection"]
+	path = Assets/Sources/commonscriptscollection
+	url = https://github.com/yoz75/commonscriptscollection

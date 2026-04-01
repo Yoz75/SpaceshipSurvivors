@@ -1,3 +1,4 @@
+using CSC;
 using UnityEngine;
 
 namespace SpS
@@ -13,8 +14,26 @@ namespace SpS
         private Rigidbody2D Rigidbody;
         private float MaximalSpeed;
 
+        private bool IsPaused;
+
         private void Start()
         {
+            GameState.Instance.StateChanged += (state) =>
+            {
+                if(state == State.Pause)
+                {
+                    IsPaused = true;
+                }
+                else if(state == State.Defeat)
+                {
+                    Destroy(gameObject);
+                }
+                else
+                {
+                    IsPaused = false;
+                }
+            };
+
             Rigidbody = GetComponent<Rigidbody2D>();
             Rigidbody.gravityScale = 0;
             Rigidbody.linearVelocity = Vector3.zero; //at some reason body still falling even with
@@ -22,6 +41,11 @@ namespace SpS
             {
                 Target = GameObject.FindGameObjectWithTag(TargetTag).GetComponent<Transform>();
             }
+        }
+
+        private void Update()
+        {
+            if(IsPaused) Rigidbody.linearVelocity = Vector2.zero;
         }
 
         public override void Move(float xImpulse, float yImpulse)

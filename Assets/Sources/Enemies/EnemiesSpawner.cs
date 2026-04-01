@@ -29,8 +29,26 @@ namespace SpS
         [SerializeField] private List<EnemiesStage> Stages;
         private EnemiesStage SelectedStage;
 
+        private bool IsPaused;
+
         private void Start()
         {
+            GameState.Instance.StateChanged += (state) =>
+            {
+                if(state == State.Pause)
+                {
+                    IsPaused = true;
+                }
+                else if(state == State.Defeat)
+                {
+                    Destroy(gameObject);
+                }
+                else
+                {
+                    IsPaused = false;
+                }
+            };
+
             StartCoroutine(StageChangeCoroutine());
             StartCoroutine(SpawnCoroutine());
         }
@@ -39,6 +57,7 @@ namespace SpS
         {
             while(true)
             {
+                while(IsPaused) yield return null;
                 WeightedEnemy enemyPrefab = WeightedSelect<List<WeightedEnemy>, WeightedEnemy>.SelectRandom(SelectedStage.Enemies);
 
                 GameObject enemy = Instantiate(enemyPrefab.EnemyPrefab);
@@ -55,6 +74,7 @@ namespace SpS
             int stageIndex = 0;
             while(true)
             {
+                while(IsPaused) yield return null;
                 if(stageIndex >= Stages.Count) stageIndex = 0;
 
                 SelectedStage = Stages[stageIndex];
