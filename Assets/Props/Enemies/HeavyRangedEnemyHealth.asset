@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4928e6bac76f1c44089410a3d380e8ee, type: 3}
   m_Name: HeavyRangedEnemyHealth
   m_EditorClassIdentifier: Assembly-CSharp::SpS.HealthProps
-  MaxHealth: 400
-  InitHealth: 400
+  MaxHealth: 1500
+  InitHealth: 1500

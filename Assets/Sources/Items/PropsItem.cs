@@ -7,10 +7,11 @@ namespace SpS
     public class PropsItem : Item
     {
         public float PlayerSpeed, PlayerRotationSpeed;
-        public float PlayerDamage;
+        public float PlayerDamage, PlayerAttackCooldownDecrease;
         public float PlayerHeal, PlayerMaxHPIncrease;
 
         private const string PlayerTag = "Player", PlayerBlastersTag = "PlayerBlasters";
+        private const float MinPlayerAttackCooldown = 0.01f;
         private PlayerMover PlayerMover;
         private List<PlayerAttacker> PlayerBlasters = new();
         private Health PlayerHealth;
@@ -28,7 +29,7 @@ namespace SpS
 
             UpdateMovementProps();
             UpdatePlayerHealth();
-            UpdatePlayerDamage();
+            UpdatePlayerAttachCharacteristics();
         }
 
         private void UpdateMovementProps()
@@ -47,11 +48,14 @@ namespace SpS
             PlayerHealth.Heal(PlayerHeal);
         }
 
-        private void UpdatePlayerDamage()
+        private void UpdatePlayerAttachCharacteristics()
         {
             foreach(var blaster in PlayerBlasters)
             {
-                blaster.GetProps().Damage += PlayerDamage;
+                var props = blaster.GetProps();
+                props.Damage += PlayerDamage;
+                props.Cooldown -= PlayerAttackCooldownDecrease;
+                props.Cooldown = Mathf.Clamp(props.Cooldown, MinPlayerAttackCooldown, float.MaxValue);
             }
         }
     }

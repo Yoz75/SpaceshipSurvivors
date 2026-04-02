@@ -30,7 +30,7 @@ namespace SpS
 
         public override void Rotate(float angle)
         {
-            const float rotationMultiplier = 10;
+            const float rotationMultiplier = 6;
 
             Rigidbody.angularVelocity = 0;
             transform.eulerAngles += new Vector3(0, 0, angle) * rotationMultiplier;
