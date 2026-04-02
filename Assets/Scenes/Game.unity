@@ -1798,7 +1798,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 783662335}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1926942902}
+        m_TargetAssemblyTypeName: CSC.SceneLoader, com.yoz75.csc
+        m_MethodName: Load
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Menu
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &783662335
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2519,7 +2531,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1228699061}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1926942902}
+        m_TargetAssemblyTypeName: CSC.SceneLoader, com.yoz75.csc
+        m_MethodName: Load
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Game
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1228699061
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4396,7 +4420,7 @@ MonoBehaviour:
     - Weight_: 300
       EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
     SpawnCooldown: 8
-    StageTime: 40
+    StageTime: 30
   - Enemies:
     - Weight_: 500
       EnemyPrefab: {fileID: 5841290379217031081, guid: 7a35fefd4385a154289208b88b29aae4, type: 3}
@@ -4406,7 +4430,7 @@ MonoBehaviour:
       EnemyPrefab: {fileID: 7293539173352176049, guid: 3dbb4abfefa1b884ca5c33ff01ee0505, type: 3}
     - Weight_: 200
       EnemyPrefab: {fileID: 7293539173352176049, guid: 3b730b2b8638ee544a1bbfe30cd8baa1, type: 3}
-    SpawnCooldown: 6
+    SpawnCooldown: 7
     StageTime: 35
   - Enemies:
     - Weight_: 250
@@ -4422,8 +4446,6 @@ MonoBehaviour:
     SpawnCooldown: 5
     StageTime: 20
   - Enemies:
-    - Weight_: 250
-      EnemyPrefab: {fileID: 5841290379217031081, guid: 7a35fefd4385a154289208b88b29aae4, type: 3}
     - Weight_: 650
       EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
     - Weight_: 500
@@ -4497,7 +4519,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  ExperiencePerLevel: 1e0000002d0000005000000078000000b40000000e0100009501000060020000
+  ExperiencePerLevel: 1e0000002d0000005000000078000000b40000000e010000950100006002000090030000
 --- !u!1 &1891537498
 GameObject:
   m_ObjectHideFlags: 0

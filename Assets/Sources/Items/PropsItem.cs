@@ -12,7 +12,7 @@ namespace SpS
 
         private const string PlayerTag = "Player", PlayerBlastersTag = "PlayerBlasters";
         private PlayerMover PlayerMover;
-        private List<BulletAttack> PlayerBlasters;
+        private List<PlayerAttacker> PlayerBlasters = new();
         private Health PlayerHealth;
 
         public override void OnSelected()
@@ -23,7 +23,7 @@ namespace SpS
             var blasters = GameObject.FindGameObjectsWithTag(PlayerBlastersTag);
             foreach(var blaster in blasters)
             {
-                PlayerBlasters.Add(blaster.GetComponent<BulletAttack>());
+                PlayerBlasters.Add(blaster.GetComponent<PlayerAttacker>());
             }
 
             UpdateMovementProps();
@@ -41,15 +41,18 @@ namespace SpS
 
         private void UpdatePlayerHealth()
         {
-            PlayerHealth.Heal(PlayerHeal);
-
             var newMaxHealth = PlayerHealth.Value + PlayerMaxHPIncrease;
             PlayerHealth.SetMaxHP(newMaxHealth);
+
+            PlayerHealth.Heal(PlayerHeal);
         }
 
         private void UpdatePlayerDamage()
         {
-
+            foreach(var blaster in PlayerBlasters)
+            {
+                blaster.GetProps().Damage += PlayerDamage;
+            }
         }
     }
 }
