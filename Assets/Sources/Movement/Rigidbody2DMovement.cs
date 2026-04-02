@@ -46,6 +46,15 @@ namespace SpS
             Rigidbody.AddRelativeForce(force);
         }
 
+        public override void Rotate(float angle)
+        {
+            Rigidbody.AddTorque(angle);
+            /*float angleRad = angle * Mathf.Deg2Rad;
+            float torque = Rigidbody.inertia * (2f * angleRad / (Time.deltaTime * Time.deltaTime));
+
+            Rigidbody.AddTorque(torque, ForceMode2D.Force);*/
+        }
+
         private void Update()
         {
             if(IsPaused) Rigidbody.linearVelocity = Vector2.zero;

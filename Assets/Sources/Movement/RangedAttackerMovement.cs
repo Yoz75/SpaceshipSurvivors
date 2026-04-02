@@ -58,6 +58,11 @@ namespace SpS
             }
         }
 
+        public override void Rotate(float angle)
+        {
+            throw new System.NotImplementedException();
+        }
+
         private void Update()
         {
             if(IsPaused) Rigidbody.linearVelocity = Vector2.zero;

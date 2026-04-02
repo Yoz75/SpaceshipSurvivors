@@ -20,10 +20,6 @@ namespace SpS
                 {
                     IsPaused = true;
                 }
-                else if(state == State.Defeat)
-                {
-                    Destroy(gameObject);
-                }
                 else
                 {
                     IsPaused = false;

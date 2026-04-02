@@ -243,7 +243,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 307620b798949a64aa28f312f70598d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpS.PrefabCreator
-  Prefab: {fileID: 7111645213762007598, guid: 756a1ea8ee3d711449a36b588461cdc0, type: 3}
+  Prefab: {fileID: 7111645213762007598, guid: 0369400f185cb344eac9bd884445ac78, type: 3}
 --- !u!114 &4680283073388254805
 MonoBehaviour:
   m_ObjectHideFlags: 0

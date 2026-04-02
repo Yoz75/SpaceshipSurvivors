@@ -7,16 +7,15 @@ namespace SpS
     /// <summary>
     /// Moves gameobject, when get input from axis or ui button
     /// </summary>
-    [RequireComponent(typeof(Rigidbody2DMovement), typeof(Rigidbody2DRotation))]
     public class PlayerMover : PropsHolder<PlayerMovementSettings>
     {
+        public Movement Movement;
+
         [SerializeField] private InputActionReference MoveInputAction;
         [SerializeField] private InputActionReference RotateInputAction;
-        private Movement Movement;
-        private IRotation Rotation;
+        [SerializeField] private InputActionReference ListInputAction;
 
         private float Impulse = 2;
-        private float MaximalSpeed = 3;
         private float RotationSpeed = 1;
 
         private bool IsPaused;
@@ -34,20 +33,16 @@ namespace SpS
                     IsPaused = false;
                 }
             };
-
-            Rotation = GetComponent<Rigidbody2DRotation>();
-            Movement = GetComponent<Rigidbody2DMovement>();
-            Rotation ??= gameObject.AddComponent<Rigidbody2DRotation>();
-            Movement ??= gameObject.AddComponent<Rigidbody2DMovement>();
         }
 
         private void FixedUpdate()
         {
             if(IsPaused) return;
-            Movement.SetMaximalSpeed(MaximalSpeed);
+            Movement.SetMaximalSpeed(Props.MovementSpeed);
 
-            float  moveAction = RotateInputAction.action.ReadValue<float>();
+            float moveAction = RotateInputAction.action.ReadValue<float>();
             float rotateAction = MoveInputAction.action.ReadValue<float>();
+            float listAction = ListInputAction.action.ReadValue<float>();
 
             if(moveAction > 0)
             {
@@ -66,6 +61,15 @@ namespace SpS
             {
                 MoveBack();
             }
+
+            if(listAction > 0)
+            {
+                MoveRight();
+            }
+            else if(listAction < 0)
+            {
+                MoveLeft();
+            }
         }
 
         private void MoveBack()
@@ -78,14 +82,24 @@ namespace SpS
             Movement.Move(0, Impulse * Props.MovementSpeed);
         }
 
+        private void MoveRight()
+        {
+            Movement.Move(Impulse * Props.MovementSpeed, 0);
+        }
+
+        private void MoveLeft()
+        {
+            Movement.Move(-Impulse * Props.MovementSpeed, 0);
+        }
+
         private void RotateRight()
         {
-            Rotation.Rotate(-RotationSpeed * Props.RotationSpeed);
+            Movement.Rotate(-RotationSpeed * Props.RotationSpeed);
         }
 
         private void RotateLeft()
         {
-            Rotation.Rotate(RotationSpeed * Props.RotationSpeed);
+            Movement.Rotate(RotationSpeed * Props.RotationSpeed);
         }
     }
 }

@@ -42,6 +42,7 @@ namespace SpS
         private void Update()
         {
             if(IsPaused) Rigidbody.linearVelocity = Vector2.zero;
+            Rigidbody.linearVelocity = Vector2.ClampMagnitude(Rigidbody.linearVelocity, MaximalSpeed);
         }
 
         public override void Move(float xImpulse, float yImpulse)
@@ -61,9 +62,13 @@ namespace SpS
             MaximalSpeed = speed;
         }
 
+        public override void Rotate(float angle)
+        {
+            throw new System.NotImplementedException();
+        }
+
         private Vector3 GetForceToTarget(float xImpulse, float yImpulse)
         {
-            Rigidbody.linearVelocity = Vector2.ClampMagnitude(Rigidbody.linearVelocity, MaximalSpeed);
             Vector2 force = (Target.position - transform.position).normalized;
             force.x *= xImpulse;
             force.y *= yImpulse;
