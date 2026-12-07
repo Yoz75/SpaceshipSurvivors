@@ -98,7 +98,7 @@ namespace SpS
                     CurrentFrameIndex = 0;
                     CurrentAnimation = currentAnimation;
                 }
-                Debug.Log(CurrentAnimation.AnimationSprites.Length);
+
                 if(CurrentFrameIndex >= CurrentAnimation.AnimationSprites.Length)
                 {
                     if(!ShouldRepeat) yield break;
