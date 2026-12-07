@@ -2788,9 +2788,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b8a2873dcfb742439a739a508a61ad7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpS.PlayerCharacteristicsContainer
-  HorizontalSpeed: 3
-  VerticalSpeed: 3
-  RotationSpeed: 1
+  HorizontalSpeed: 2.5
+  VerticalSpeed: 2.5
+  RotationSpeed: 2.5
 --- !u!1 &1228699058
 GameObject:
   m_ObjectHideFlags: 0
@@ -5815,7 +5815,7 @@ MonoBehaviour:
   MusicClips:
   - {fileID: 8300000, guid: fba7327ae1930a84696d19f22a911790, type: 3}
   MusicSource: {fileID: 2142455106}
-  Volume: 0.15
+  Volume: 0.05
 --- !u!82 &2142455106
 AudioSource:
   m_ObjectHideFlags: 0
