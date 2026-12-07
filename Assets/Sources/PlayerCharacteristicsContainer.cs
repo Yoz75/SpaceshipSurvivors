@@ -11,6 +11,7 @@ namespace SpS
         }
 
         public float HorizontalSpeed, VerticalSpeed;
+        public float RotationSpeed;
 
         private void Start()
         {

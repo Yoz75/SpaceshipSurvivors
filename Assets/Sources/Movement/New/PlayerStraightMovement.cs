@@ -20,7 +20,7 @@ namespace SpS.MovementSystem
             var verticalSpeed = verticalMovementAxis * PlayerCharacteristicsContainer.Instance.VerticalSpeed;
             var horizontalSpeed = horizontalMovementAxis * PlayerCharacteristicsContainer.Instance.HorizontalSpeed;
 
-            Rigidbody.linearVelocity = new(horizontalSpeed, verticalSpeed);
+            Rigidbody.linearVelocity = horizontalSpeed * Rigidbody.transform.right + verticalSpeed * Rigidbody.transform.up;
         }
     }
 }
