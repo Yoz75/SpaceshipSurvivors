@@ -6,7 +6,7 @@ namespace SpS.MovementSystem
     {
         public IMovement Movement;
 
-        private void Update()
+        private void FixedUpdate()
         {
             Movement.Move();
         }

@@ -6,7 +6,7 @@ namespace SpS.MovementSystem
     {
         public IRotation Rotation;
 
-        private void Update()
+        private void FixedUpdate()
         {
             Rotation.Rotate();
         }
