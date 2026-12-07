@@ -6,19 +6,17 @@ namespace SpS
     [CreateAssetMenu(menuName = "SpS/Props/Items/StatsItem")]
     public class PropsItem : Item
     {
-        public float PlayerSpeed, PlayerRotationSpeed;
+        public float PlayerHorizontalSpeed, PlayerVerticalSpeed, PlayerRotationSpeed;
         public float PlayerDamage, PlayerAttackCooldownDecrease;
         public float PlayerHeal, PlayerMaxHPIncrease;
 
         private const string PlayerTag = "Player", PlayerBlastersTag = "PlayerBlasters";
         private const float MinPlayerAttackCooldown = 0.01f;
-        private PlayerMover PlayerMover;
         private List<PlayerAttacker> PlayerBlasters = new();
         private Health PlayerHealth;
 
         public override void OnSelected()
         {
-            PlayerMover = GameObject.FindGameObjectWithTag(PlayerTag).GetComponent<PlayerMover>();
             PlayerHealth = GameObject.FindGameObjectWithTag(PlayerTag).GetComponent<Health>();
             
             var blasters = GameObject.FindGameObjectsWithTag(PlayerBlastersTag);
@@ -34,10 +32,11 @@ namespace SpS
 
         private void UpdateMovementProps()
         {
-            PlayerMovementSettings movementSettings = PlayerMover.GetProps();
+            ref float horizontalSpeed = ref PlayerCharacteristicsContainer.Instance.HorizontalSpeed;
+            ref float verticalSpeed = ref PlayerCharacteristicsContainer.Instance.VerticalSpeed;
 
-            movementSettings.MovementSpeed += PlayerSpeed;
-            movementSettings.RotationSpeed += PlayerRotationSpeed;
+            horizontalSpeed += PlayerHorizontalSpeed;
+            verticalSpeed += PlayerRotationSpeed;
         }
 
         private void UpdatePlayerHealth()

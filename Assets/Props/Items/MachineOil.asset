@@ -16,7 +16,8 @@ MonoBehaviour:
   Name: Machine Oil
   Description: Machine Oil for your mechanisms and blasters. Increases speed and
     fire rate
-  PlayerSpeed: 0.35
+  PlayerHorizontalSpeed: 0.1
+  PlayerVerticalSpeed: 0.1
   PlayerRotationSpeed: 0
   PlayerDamage: 0
   PlayerAttackCooldownDecrease: 0.075

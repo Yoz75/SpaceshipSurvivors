@@ -1,0 +1,26 @@
+
+using UnityEngine;
+
+namespace SpS.MovementSystem
+{
+    public sealed class PlayerStraightMovement : IMovement
+    {
+        private readonly Rigidbody2D Rigidbody;
+
+        public PlayerStraightMovement(Rigidbody2D rigidbody)
+        {
+            Rigidbody = rigidbody;
+        }
+
+        public void Move()
+        {
+            var verticalMovementAxis = SelectedInputAssetContainer.Instance.VerticalMovementAxisAction.action.ReadValue<float>();
+            var horizontalMovementAxis = SelectedInputAssetContainer.Instance.HorizontalMovementAxisAction.action.ReadValue<float>();
+
+            var verticalSpeed = verticalMovementAxis * PlayerCharacteristicsContainer.Instance.VerticalSpeed;
+            var horizontalSpeed = horizontalMovementAxis * PlayerCharacteristicsContainer.Instance.HorizontalSpeed;
+
+            Rigidbody.linearVelocity = new(horizontalSpeed, verticalSpeed);
+        }
+    }
+}

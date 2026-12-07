@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 81623df39ebd2a449aeb409a6fc3d3dc
+guid: 093d2ae656a2a0341b5a963d8c12090d
 ScriptedImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -127,7 +127,7 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 0, y: 0}
   animatedSpriteImportData:
-  - name: Player
+  - name: Player1
     originalName: 
     pivot: {x: 0.5, y: 0}
     alignment: 9
@@ -139,7 +139,7 @@ ScriptedImporter:
       y: 4
       width: 64
       height: 64
-    spriteID: da2092f932f6eda47aa26cc5167761f9
+    spriteID: efa3fb0f557c4294589a7f9546f8ea8e
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -153,12 +153,12 @@ ScriptedImporter:
   asepriteLayers:
   - layerIndex: 0
     uuid:
-      value0: 1875862075
+      value0: 3771843626
       value1: 0
       value2: 0
       value3: 0
     guid: 0
-    name: Player
+    name: Player1
     layerFlags: 0
     layerType: 0
     blendMode: 0
@@ -171,7 +171,7 @@ ScriptedImporter:
         y: 0
         width: 64
         height: 64
-      spriteId: da2092f932f6eda47aa26cc5167761f9
+      spriteId: efa3fb0f557c4294589a7f9546f8ea8e
     linkedCells: []
     tileCells: []
     tileSetIndex: 0
