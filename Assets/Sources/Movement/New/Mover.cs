@@ -1,3 +1,4 @@
+using CSC;
 using UnityEngine;
 
 namespace SpS.MovementSystem
@@ -6,9 +7,33 @@ namespace SpS.MovementSystem
     {
         public IMovement Movement;
 
+        private bool IsPaused;
+
+        private void Start()
+        {
+            GameState.Instance.StateChanged += (state) =>
+            {
+                if(state == State.Pause)
+                {
+                    IsPaused = true;
+                }
+                else
+                {
+                    IsPaused = false;
+                }
+            };
+        }
+
         private void FixedUpdate()
         {
-            Movement.Move();
+            if(IsPaused)
+            {
+                Movement.StopMoving();
+            }
+            else
+            {
+                Movement.Move();
+            }
         }
     }
 }

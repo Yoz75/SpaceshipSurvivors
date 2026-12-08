@@ -22,5 +22,10 @@ namespace SpS.MovementSystem
 
             Rigidbody.linearVelocity = horizontalSpeed * Rigidbody.transform.right + verticalSpeed * Rigidbody.transform.up;
         }
+
+        public void StopMoving()
+        {
+            Rigidbody.linearVelocity = Vector3.zero;
+        }
     }
 }

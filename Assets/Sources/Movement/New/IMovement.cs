@@ -10,5 +10,10 @@ namespace SpS.MovementSystem
         /// Move this something
         /// </summary>
         public void Move();
+
+        /// <summary>
+        /// Stop moving this something if it moves
+        /// </summary>
+        public void StopMoving();
     }
 }

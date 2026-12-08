@@ -1,3 +1,4 @@
+using CSC;
 using UnityEngine;
 
 namespace SpS.MovementSystem
@@ -5,10 +6,33 @@ namespace SpS.MovementSystem
     public sealed class Rotator : MonoBehaviour
     {
         public IRotation Rotation;
+        private bool IsPaused;
+
+        private void Start()
+        {
+            GameState.Instance.StateChanged += (state) =>
+            {
+                if(state == State.Pause)
+                {
+                    IsPaused = true;
+                }
+                else
+                {
+                    IsPaused = false;
+                }
+            };
+        }
 
         private void FixedUpdate()
         {
-            Rotation.Rotate();
+            if(IsPaused)
+            {
+                Rotation.StopRotating();
+            }
+            else
+            {
+                Rotation.Rotate();
+            }
         }
     }
 }

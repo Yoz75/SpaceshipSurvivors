@@ -20,5 +20,10 @@ namespace SpS
             Rigidbody.angularVelocity = 0;
             Rigidbody.transform.eulerAngles += new Vector3(0, 0, rotation);
         }
+
+        public void StopRotating()
+        {
+            Rigidbody.angularVelocity = 0;
+        }
     }
 }
