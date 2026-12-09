@@ -1,0 +1,40 @@
+using SpS.MovementSystem;
+using System;
+using UnityEngine;
+
+namespace SpS.MovementSystem
+{
+    public enum PlayerMovementType
+    {
+        Straight = 0,
+        Sloppy
+    }
+}
+
+namespace SpS
+{
+
+    public class PlayerMovementReplaceArtifactAction : ArtifactAction
+    {
+        [SerializeField] SpS.MovementSystem.PlayerMovementType MovementType;
+
+        public override void Activate()
+        {
+            const string playerTag = "Player";
+            var player = GameObject.FindGameObjectWithTag(playerTag);
+            if(player == null)
+            {
+                Debug.LogError("Couldn't find an object iwht Player tag!");
+                return;
+            }
+
+            var rigidbody = player.GetComponent<Rigidbody2D>();
+            player.GetComponent<Mover>().Movement = MovementType switch
+            {
+                MovementSystem.PlayerMovementType.Straight => new PlayerStraightMovement(rigidbody),
+
+                _ => throw new ArgumentException($"Unknown enum value: {MovementType}")
+            };
+        }
+    }
+}

@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace SpS
@@ -12,6 +13,19 @@ namespace SpS
 
         public float HorizontalSpeed, VerticalSpeed;
         public float RotationSpeed;
+
+        public IReadOnlyCollection<string> PlayerArtifacts => PlayerArtifacts_;
+
+        private HashSet<string> PlayerArtifacts_ = new();
+
+        /// <summary>
+        /// Add artifact or silently do nothing if already added
+        /// </summary>
+        /// <param name="id"></param>
+        public void AddArtifact(string id)
+        {
+            PlayerArtifacts_.Add(id);
+        }
 
         private void Start()
         {

@@ -1,5 +1,6 @@
 using CSC;
 using System.Collections;
+using System.Globalization;
 using UnityEngine;
 
 namespace SpS
@@ -30,6 +31,20 @@ namespace SpS
             };
 
             StartCoroutine(AttackCoroutine());
+        }
+
+        private void OnDestroy()
+        {
+            const string deathSoundPlayerTag = "DeathSoundPlayer";
+
+            var soundPlayer = GameObject.FindGameObjectWithTag(deathSoundPlayerTag);
+            if(soundPlayer == null)
+            {
+                Debug.Log("An AudioSource with DeathSoundPlayer wasn't found. Skipping playing sound...");
+            }
+
+            soundPlayer.transform.position = transform.position;
+            soundPlayer.GetComponent<AudioSource>().Play();
         }
 
         private IEnumerator AttackCoroutine()
