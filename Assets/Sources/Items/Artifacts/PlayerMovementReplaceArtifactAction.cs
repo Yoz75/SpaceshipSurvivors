@@ -13,10 +13,9 @@ namespace SpS.MovementSystem
 
 namespace SpS
 {
-
     public class PlayerMovementReplaceArtifactAction : ArtifactAction
     {
-        [SerializeField] SpS.MovementSystem.PlayerMovementType MovementType;
+        [SerializeField] MovementSystem.PlayerMovementType MovementType;
 
         public override void Activate()
         {
@@ -32,7 +31,8 @@ namespace SpS
             player.GetComponent<Mover>().Movement = MovementType switch
             {
                 MovementSystem.PlayerMovementType.Straight => new PlayerStraightMovement(rigidbody),
-
+                MovementSystem.PlayerMovementType.Sloppy =>
+                   new PlayerSloppyMovement(rigidbody, PlayerCharacteristicsContainer.Instance.HorizontalSpeed, PlayerCharacteristicsContainer.Instance.VerticalSpeed),
                 _ => throw new ArgumentException($"Unknown enum value: {MovementType}")
             };
         }

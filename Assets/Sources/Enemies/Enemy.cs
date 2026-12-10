@@ -41,6 +41,7 @@ namespace SpS
             if(soundPlayer == null)
             {
                 Debug.Log("An AudioSource with DeathSoundPlayer wasn't found. Skipping playing sound...");
+                return;
             }
 
             soundPlayer.transform.position = transform.position;
