@@ -14,9 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpS.PropsItem
   Thumbnail: {fileID: 210663872, guid: 53f5199ded9d5ee4ebc9e3e33cb98814, type: 3}
   Name: New Blastor
+  Rarity: 2
   Description: A new blastor for your spaceship. This one enough to increase your
     damage by 15 and health by 10
-  PlayerSpeed: 0
+  PlayerHorizontalSpeed: 0
+  PlayerVerticalSpeed: 0
   PlayerRotationSpeed: 0
   PlayerDamage: 15
   PlayerAttackCooldownDecrease: 0

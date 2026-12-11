@@ -6,7 +6,7 @@ namespace SpS
     /// <summary>
     /// Artifact rarity. Each value is weight
     /// </summary>
-    public enum ItemRarity : long
+    public enum ItemRarity : int
     {
         // Btw 2 enum members can't have same vlaue, govnokod!
         /*
@@ -15,10 +15,10 @@ namespace SpS
             Epic = 20%
             Legendary = 5%
         */
-        Basic = 50,
-        Rare = 25,
-        Epic = 20,
-        Legendary = 6
+        Basic,
+        Rare,
+        Epic,
+        Legendary
     }
 
     public abstract class Item : ScriptableObject

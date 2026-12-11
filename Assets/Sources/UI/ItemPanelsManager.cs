@@ -20,6 +20,7 @@ namespace SpS.UI
         public List<WeightedItem> Items;
     }
 
+    // Depricated!!
     public class ItemPanelsManager : MonoBehaviour
     {
         [SerializeField] List<ItemPanel> Panels;

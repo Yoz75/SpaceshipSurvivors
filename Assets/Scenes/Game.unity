@@ -687,7 +687,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &149541820
 Transform:
@@ -1541,7 +1541,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &683620854
 Transform:
@@ -1847,7 +1847,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 815525019}
-  - component: {fileID: 815525020}
   m_Layer: 5
   m_Name: Items
   m_TagString: Untagged
@@ -1877,98 +1876,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &815525020
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 815525018}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6b6ef9c4b5fbde54ab9966572711bfc0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemsPanel
-  Panels:
-  - {fileID: 1588385924}
-  - {fileID: 1389676495}
-  - {fileID: 1348000998}
-  ItemsPerXPLevel:
-  - Items:
-    - Weight_: 8000
-      Item: {fileID: 11400000, guid: 7d2fe4fd961353246ac6347b8c126c71, type: 2}
-    - Weight_: 8000
-      Item: {fileID: 11400000, guid: 8fbee1ba5fad14845b0079127141d664, type: 2}
-    - Weight_: 10000
-      Item: {fileID: 11400000, guid: 02731832f262c194b99055ca463a79bd, type: 2}
-    - Weight_: 1000
-      Item: {fileID: 11400000, guid: bb0a3fc3cc41f8641ad25d9bca6f3922, type: 2}
-    - Weight_: 500
-      Item: {fileID: 11400000, guid: 19e12ff7293b0e04bab02731f99ee2f7, type: 2}
-  - Items:
-    - Weight_: 8000
-      Item: {fileID: 11400000, guid: 7d2fe4fd961353246ac6347b8c126c71, type: 2}
-    - Weight_: 8000
-      Item: {fileID: 11400000, guid: 8fbee1ba5fad14845b0079127141d664, type: 2}
-    - Weight_: 10000
-      Item: {fileID: 11400000, guid: 02731832f262c194b99055ca463a79bd, type: 2}
-    - Weight_: 1000
-      Item: {fileID: 11400000, guid: bb0a3fc3cc41f8641ad25d9bca6f3922, type: 2}
-    - Weight_: 500
-      Item: {fileID: 11400000, guid: 19e12ff7293b0e04bab02731f99ee2f7, type: 2}
-  - Items:
-    - Weight_: 7000
-      Item: {fileID: 11400000, guid: 7d2fe4fd961353246ac6347b8c126c71, type: 2}
-    - Weight_: 7000
-      Item: {fileID: 11400000, guid: 8fbee1ba5fad14845b0079127141d664, type: 2}
-    - Weight_: 5000
-      Item: {fileID: 11400000, guid: 02731832f262c194b99055ca463a79bd, type: 2}
-    - Weight_: 2500
-      Item: {fileID: 11400000, guid: bb0a3fc3cc41f8641ad25d9bca6f3922, type: 2}
-    - Weight_: 3500
-      Item: {fileID: 11400000, guid: 19e12ff7293b0e04bab02731f99ee2f7, type: 2}
-    - Weight_: 7000
-      Item: {fileID: 11400000, guid: 9e6d201c7b3bce64d8e62609c9305733, type: 2}
-  - Items:
-    - Weight_: 7000
-      Item: {fileID: 11400000, guid: 7d2fe4fd961353246ac6347b8c126c71, type: 2}
-    - Weight_: 7000
-      Item: {fileID: 11400000, guid: 8fbee1ba5fad14845b0079127141d664, type: 2}
-    - Weight_: 5000
-      Item: {fileID: 11400000, guid: 02731832f262c194b99055ca463a79bd, type: 2}
-    - Weight_: 3500
-      Item: {fileID: 11400000, guid: bb0a3fc3cc41f8641ad25d9bca6f3922, type: 2}
-    - Weight_: 3500
-      Item: {fileID: 11400000, guid: 19e12ff7293b0e04bab02731f99ee2f7, type: 2}
-    - Weight_: 7000
-      Item: {fileID: 11400000, guid: 9e6d201c7b3bce64d8e62609c9305733, type: 2}
-  - Items:
-    - Weight_: 4500
-      Item: {fileID: 11400000, guid: 7d2fe4fd961353246ac6347b8c126c71, type: 2}
-    - Weight_: 7000
-      Item: {fileID: 11400000, guid: 8fbee1ba5fad14845b0079127141d664, type: 2}
-    - Weight_: 3000
-      Item: {fileID: 11400000, guid: bb0a3fc3cc41f8641ad25d9bca6f3922, type: 2}
-    - Weight_: 3500
-      Item: {fileID: 11400000, guid: 19e12ff7293b0e04bab02731f99ee2f7, type: 2}
-    - Weight_: 7000
-      Item: {fileID: 11400000, guid: 9e6d201c7b3bce64d8e62609c9305733, type: 2}
-    - Weight_: 7000
-      Item: {fileID: 11400000, guid: 39016d2830c340141915af4968e78f91, type: 2}
-  - Items:
-    - Weight_: 4500
-      Item: {fileID: 11400000, guid: 7d2fe4fd961353246ac6347b8c126c71, type: 2}
-    - Weight_: 7000
-      Item: {fileID: 11400000, guid: 8fbee1ba5fad14845b0079127141d664, type: 2}
-    - Weight_: 3500
-      Item: {fileID: 11400000, guid: bb0a3fc3cc41f8641ad25d9bca6f3922, type: 2}
-    - Weight_: 3500
-      Item: {fileID: 11400000, guid: 19e12ff7293b0e04bab02731f99ee2f7, type: 2}
-    - Weight_: 7000
-      Item: {fileID: 11400000, guid: 9e6d201c7b3bce64d8e62609c9305733, type: 2}
-    - Weight_: 4500
-      Item: {fileID: 11400000, guid: 39016d2830c340141915af4968e78f91, type: 2}
-  PlayerXP: {fileID: 1765748642}
 --- !u!1 &843238117
 GameObject:
   m_ObjectHideFlags: 0
@@ -2015,6 +1922,76 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpS.DefeatUI
   UIPanel: {fileID: 1020080332}
   AchievedLevelText: {fileID: 18416180}
+--- !u!1 &890368101
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 890368102}
+  - component: {fileID: 890368103}
+  - component: {fileID: 890368104}
+  m_Layer: 0
+  m_Name: ItemDroppers
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 2147483647
+  m_IsActive: 1
+--- !u!4 &890368102
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890368101}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2016384935}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &890368103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890368101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0998261ce67225c4b899a51c71e9b976, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.UI.ItemDropper
+  Panels:
+  - {fileID: 1588385924}
+  - {fileID: 1389676495}
+  PlayerXP: {fileID: 1765748642}
+  Pools:
+  - Pool: {fileID: 11400000, guid: 483c12f411736484baa1360f3a52f7e6, type: 2}
+    MinXPLevel: 0
+--- !u!114 &890368104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890368101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0998261ce67225c4b899a51c71e9b976, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.UI.ItemDropper
+  Panels:
+  - {fileID: 1348000998}
+  PlayerXP: {fileID: 1765748642}
+  Pools:
+  - Pool: {fileID: 11400000, guid: bb53884744705e74db9a7c46f86455d1, type: 2}
+    MinXPLevel: 0
 --- !u!1 &1020080332
 GameObject:
   m_ObjectHideFlags: 0
@@ -2238,7 +2215,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1188423989
 Transform:
@@ -2269,7 +2246,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpS.PlayerCharacteristicsContainer
   HorizontalSpeed: 2.5
   VerticalSpeed: 2.5
-  RotationSpeed: 2.5
+  RotationSpeed: 120
 --- !u!1 &1228699058
 GameObject:
   m_ObjectHideFlags: 0
@@ -2698,7 +2675,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 5
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
@@ -2717,6 +2694,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 2142455108}
@@ -2731,7 +2712,11 @@ PrefabInstance:
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_Target
       value: 
-      objectReference: {fileID: 815525020}
+      objectReference: {fileID: 890368103}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_Target
+      value: 
+      objectReference: {fileID: 890368104}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
@@ -2746,6 +2731,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
@@ -2765,6 +2754,10 @@ PrefabInstance:
       value: HidePanels
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_MethodName
+      value: HidePanels
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: SpS.ComponentEnabler, Assembly-CSharp
       objectReference: {fileID: 0}
@@ -2778,7 +2771,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_TargetAssemblyTypeName
-      value: SpS.UI.ItemPanelsManager, Assembly-CSharp
+      value: SpS.UI.ItemDropper, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_TargetAssemblyTypeName
+      value: SpS.UI.ItemDropper, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -2794,6 +2791,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 9056223385836394516, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
@@ -2951,7 +2952,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 5
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
@@ -2970,6 +2971,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 2142455108}
@@ -2984,7 +2989,11 @@ PrefabInstance:
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_Target
       value: 
-      objectReference: {fileID: 815525020}
+      objectReference: {fileID: 890368103}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_Target
+      value: 
+      objectReference: {fileID: 890368104}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
@@ -2999,6 +3008,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
@@ -3018,6 +3031,10 @@ PrefabInstance:
       value: HidePanels
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_MethodName
+      value: HidePanels
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: SpS.ComponentEnabler, Assembly-CSharp
       objectReference: {fileID: 0}
@@ -3031,7 +3048,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_TargetAssemblyTypeName
-      value: SpS.UI.ItemPanelsManager, Assembly-CSharp
+      value: SpS.UI.ItemDropper, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_TargetAssemblyTypeName
+      value: SpS.UI.ItemDropper, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -3047,6 +3068,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -4015,8 +4040,32 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 815525020}
-        m_TargetAssemblyTypeName: SpS.UI.ItemPanelsManager, Assembly-CSharp
+      - m_Target: {fileID: 890368103}
+        m_TargetAssemblyTypeName: SpS.UI.ItemDropper, Assembly-CSharp
+        m_MethodName: ShowPanels
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 890368104}
+        m_TargetAssemblyTypeName: SpS.UI.ItemDropper, Assembly-CSharp
+        m_MethodName: ShowPanels
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 890368103}
+        m_TargetAssemblyTypeName: SpS.UI.ItemDropper, Assembly-CSharp
         m_MethodName: ChooseRandomItemsForPanels
         m_Mode: 1
         m_Arguments:
@@ -4027,9 +4076,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 815525020}
-        m_TargetAssemblyTypeName: SpS.UI.ItemPanelsManager, Assembly-CSharp
-        m_MethodName: ShowPanels
+      - m_Target: {fileID: 890368104}
+        m_TargetAssemblyTypeName: SpS.UI.ItemDropper, Assembly-CSharp
+        m_MethodName: ChooseRandomItemsForPanels
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4391,6 +4440,7 @@ Transform:
   - {fileID: 149541820}
   - {fileID: 1188423989}
   - {fileID: 1609352667}
+  - {fileID: 890368102}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2034314722
@@ -604622,7 +604672,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &2142455104
 Transform:
@@ -605053,7 +605103,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 5
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
@@ -605072,6 +605122,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 2142455108}
@@ -605086,7 +605140,11 @@ PrefabInstance:
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_Target
       value: 
-      objectReference: {fileID: 815525020}
+      objectReference: {fileID: 890368103}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_Target
+      value: 
+      objectReference: {fileID: 890368104}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
@@ -605101,6 +605159,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
@@ -605120,6 +605182,10 @@ PrefabInstance:
       value: HidePanels
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_MethodName
+      value: HidePanels
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: SpS.ComponentEnabler, Assembly-CSharp
       objectReference: {fileID: 0}
@@ -605133,7 +605199,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_TargetAssemblyTypeName
-      value: SpS.UI.ItemPanelsManager, Assembly-CSharp
+      value: SpS.UI.ItemDropper, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_TargetAssemblyTypeName
+      value: SpS.UI.ItemDropper, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -605149,6 +605219,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7482659644858489718, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[5].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []

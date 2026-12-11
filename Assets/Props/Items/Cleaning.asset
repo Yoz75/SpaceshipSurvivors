@@ -14,10 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpS.PropsItem
   Thumbnail: {fileID: 622188474, guid: 53f5199ded9d5ee4ebc9e3e33cb98814, type: 3}
   Name: Cleaning
+  Rarity: 0
   Description: Professional dry cleaning of your ship. It will shine! + 30 max HP,
     full health
-  PlayerSpeed: 0
+  PlayerHorizontalSpeed: 0
+  PlayerVerticalSpeed: 0
   PlayerRotationSpeed: 0
   PlayerDamage: 0
+  PlayerAttackCooldownDecrease: 0
   PlayerHeal: 99999
   PlayerMaxHPIncrease: 30

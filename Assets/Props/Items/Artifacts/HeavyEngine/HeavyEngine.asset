@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpS.Artifact
   Thumbnail: {fileID: -6322841899982183920, guid: b24f0d3d70ff3284c817495aed5aef90, type: 3}
   Name: Heavy Engine
+  Rarity: 2
   Description: A powerful and strong engine. Increases your health, but makes you
     slower and  clumsy
   PlayerHorizontalSpeed: 0
