@@ -61,7 +61,7 @@ namespace SpS
                 WeightedEnemy enemyPrefab = WeightedSelect<List<WeightedEnemy>, WeightedEnemy>.SelectRandom(SelectedStage.Enemies);
 
                 GameObject enemy = Instantiate(enemyPrefab.EnemyPrefab, Target.position, Target.rotation);
-                Vector2 center = transform.position;
+                Vector2 center = Target.position;
                 Vector2 position = center + UnityEngine.Random.onUnitCircle * SpawnRadius;
 
                 enemy.transform.position = position;
