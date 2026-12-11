@@ -29,6 +29,8 @@ namespace SpS
             var velocity = Rigidbody.linearVelocity;
             velocity.x = Mathf.Clamp(velocity.x, -MaximalHorizontalSpeed, MaximalHorizontalSpeed);
             velocity.y = Mathf.Clamp(velocity.y, -MaximalVerticalSpeed, MaximalVerticalSpeed);
+
+            Rigidbody.linearVelocity = velocity;
         }
 
         public void StopMoving()
