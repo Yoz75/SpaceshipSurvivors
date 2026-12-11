@@ -3389,6 +3389,58 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 68cb8c61f8b54bc418c30c444c12c6a0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpS.UI.ItemPanel
+--- !u!1 &1609352666
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1609352667}
+  - component: {fileID: 1609352668}
+  m_Layer: 0
+  m_Name: EnemySpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 2147483647
+  m_IsActive: 1
+--- !u!4 &1609352667
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1609352666}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2016384935}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1609352668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1609352666}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84532743b6e7fd54eaec81f9d649adc8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.EnemiesSpawner
+  Target: {fileID: 1765748632}
+  SpawnRadius: 10
+  Stages:
+  - Enemies:
+    - Weight_: 100
+      EnemyPrefab: {fileID: 5841290379217031081, guid: 7a35fefd4385a154289208b88b29aae4, type: 3}
+    SpawnCooldown: 7.5
+    StageTime: 30
 --- !u!1 &1620529093
 GameObject:
   m_ObjectHideFlags: 0
@@ -3705,7 +3757,6 @@ GameObject:
   - component: {fileID: 1765748638}
   - component: {fileID: 1765748639}
   - component: {fileID: 1765748640}
-  - component: {fileID: 1765748641}
   - component: {fileID: 1765748642}
   - component: {fileID: 1765748643}
   - component: {fileID: 1765748644}
@@ -3925,68 +3976,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c2a4031da416f8478fcbda8aab8c845, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpS.Destroyable
---- !u!114 &1765748641
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1765748630}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 84532743b6e7fd54eaec81f9d649adc8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpS.EnemiesSpawner
-  SpawnRadius: 20
-  Arena:
-    serializedVersion: 2
-    x: -50
-    y: -50
-    width: 100
-    height: 100
-  Stages:
-  - Enemies:
-    - Weight_: 1000
-      EnemyPrefab: {fileID: 5841290379217031081, guid: 7a35fefd4385a154289208b88b29aae4, type: 3}
-    - Weight_: 300
-      EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
-    SpawnCooldown: 8
-    StageTime: 25
-  - Enemies:
-    - Weight_: 500
-      EnemyPrefab: {fileID: 5841290379217031081, guid: 7a35fefd4385a154289208b88b29aae4, type: 3}
-    - Weight_: 500
-      EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
-    - Weight_: 450
-      EnemyPrefab: {fileID: 7293539173352176049, guid: 3dbb4abfefa1b884ca5c33ff01ee0505, type: 3}
-    - Weight_: 200
-      EnemyPrefab: {fileID: 7293539173352176049, guid: 3b730b2b8638ee544a1bbfe30cd8baa1, type: 3}
-    SpawnCooldown: 6.5
-    StageTime: 20
-  - Enemies:
-    - Weight_: 250
-      EnemyPrefab: {fileID: 5841290379217031081, guid: 7a35fefd4385a154289208b88b29aae4, type: 3}
-    - Weight_: 650
-      EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
-    - Weight_: 500
-      EnemyPrefab: {fileID: 7293539173352176049, guid: 3dbb4abfefa1b884ca5c33ff01ee0505, type: 3}
-    - Weight_: 500
-      EnemyPrefab: {fileID: 7293539173352176049, guid: 3b730b2b8638ee544a1bbfe30cd8baa1, type: 3}
-    - Weight_: 350
-      EnemyPrefab: {fileID: 7293539173352176049, guid: 90495d344704e8b408c068acc3b3a085, type: 3}
-    SpawnCooldown: 4
-    StageTime: 15
-  - Enemies:
-    - Weight_: 650
-      EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
-    - Weight_: 500
-      EnemyPrefab: {fileID: 7293539173352176049, guid: 3dbb4abfefa1b884ca5c33ff01ee0505, type: 3}
-    - Weight_: 500
-      EnemyPrefab: {fileID: 7293539173352176049, guid: 3b730b2b8638ee544a1bbfe30cd8baa1, type: 3}
-    - Weight_: 350
-      EnemyPrefab: {fileID: 7293539173352176049, guid: 90495d344704e8b408c068acc3b3a085, type: 3}
-    SpawnCooldown: 3.5
-    StageTime: 15
 --- !u!114 &1765748642
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4401,6 +4390,7 @@ Transform:
   - {fileID: 1926942901}
   - {fileID: 149541820}
   - {fileID: 1188423989}
+  - {fileID: 1609352667}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2034314722

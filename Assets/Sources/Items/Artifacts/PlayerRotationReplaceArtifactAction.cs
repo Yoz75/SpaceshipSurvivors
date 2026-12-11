@@ -13,9 +13,10 @@ namespace SpS.MovementSystem
 
 namespace SpS
 {
+    [CreateAssetMenu(menuName = "SpS/Artifacts/Actions/PlayerRotationReplaceAction")]
     public class PlayerRotationReplaceArtifactAction : ArtifactAction
     {
-        [SerializeField] MovementSystem.PlayerRotationType RotationType;
+        [SerializeField] PlayerRotationType RotationType;
 
         public override void Activate()
         {

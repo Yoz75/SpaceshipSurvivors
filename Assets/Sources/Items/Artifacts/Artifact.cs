@@ -21,7 +21,7 @@ namespace SpS
         Legendary = 6
     }
 
-    [CreateAssetMenu(fileName = "Artifact", menuName = "Sps/Items/Artifacts/Artifact")]
+    [CreateAssetMenu(fileName = "Artifact", menuName = "SpS/Artifacts/Artifact")]
     public class Artifact : PropsItem
     {
         [SerializeField] private string Id_;

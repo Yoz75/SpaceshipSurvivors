@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07c052a72075fa142ba5e84acce9a762, type: 3}
+  m_Name: HeavyEngine
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.Artifact
+  Thumbnail: {fileID: -6322841899982183920, guid: b24f0d3d70ff3284c817495aed5aef90, type: 3}
+  Name: Heavy Engine
+  Description: A powerful and strong engine. Increases your health, but makes you
+    slower and  clumsy
+  PlayerHorizontalSpeed: 0
+  PlayerVerticalSpeed: 0
+  PlayerRotationSpeed: 0
+  PlayerDamage: 0
+  PlayerAttackCooldownDecrease: 0
+  PlayerHeal: 100
+  PlayerMaxHPIncrease: 100
+  Id_: SpS_HeavyEngine
+  Actions:
+  - {fileID: 11400000, guid: c0d01dbe7c8b358489db897dbaa18ca2, type: 2}
+  - {fileID: 11400000, guid: 5ea13a6f5fd277841bfe84a39cd25f3e, type: 2}

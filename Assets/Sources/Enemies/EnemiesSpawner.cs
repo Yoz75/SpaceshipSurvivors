@@ -24,8 +24,8 @@ namespace SpS
 
     public class EnemiesSpawner : MonoBehaviour
     {
+        [SerializeField] private Transform Target;
         [SerializeField] private float SpawnRadius;
-        [SerializeField] private Rect Arena;
         [SerializeField] private List<EnemiesStage> Stages;
         private EnemiesStage SelectedStage;
 
@@ -60,7 +60,7 @@ namespace SpS
                 while(IsPaused) yield return null;
                 WeightedEnemy enemyPrefab = WeightedSelect<List<WeightedEnemy>, WeightedEnemy>.SelectRandom(SelectedStage.Enemies);
 
-                GameObject enemy = Instantiate(enemyPrefab.EnemyPrefab);
+                GameObject enemy = Instantiate(enemyPrefab.EnemyPrefab, Target.position, Target.rotation);
                 Vector2 center = transform.position;
                 Vector2 position = center + UnityEngine.Random.onUnitCircle * SpawnRadius;
 
