@@ -33,7 +33,7 @@ namespace SpS
             {
                 PlayerRotationType.Straight => new PlayerStraightRotation(rigidbody),
                 PlayerRotationType.Sloppy =>
-                   new PlayerSloppyRotation(rigidbody, PlayerCharacteristicsContainer.Instance.RotationSpeed),
+                   new PlayerSloppyRotation(rigidbody),
                 _ => throw new ArgumentException($"Unknown enum value: {RotationType}")
             };
         }

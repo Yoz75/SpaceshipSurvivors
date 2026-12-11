@@ -6,14 +6,10 @@ namespace SpS
     public class PlayerSloppyMovement : IMovement
     {
         private readonly Rigidbody2D Rigidbody;
-        private readonly float MaximalHorizontalSpeed;
-        private readonly float MaximalVerticalSpeed;
 
-        public PlayerSloppyMovement(Rigidbody2D rigidbody, float maximalHorizontalSpeed, float maximalVerticalSpeed)
+        public PlayerSloppyMovement(Rigidbody2D rigidbody)
         {
             Rigidbody = rigidbody;
-            MaximalHorizontalSpeed = maximalHorizontalSpeed;
-            MaximalVerticalSpeed = maximalVerticalSpeed;
         }
 
         public void Move()
@@ -21,14 +17,17 @@ namespace SpS
             var verticalMovementAxis = SelectedInputAssetContainer.Instance.VerticalMovementAxisAction.action.ReadValue<float>();
             var horizontalMovementAxis = SelectedInputAssetContainer.Instance.HorizontalMovementAxisAction.action.ReadValue<float>();
 
-            var force = new Vector3(horizontalMovementAxis * PlayerCharacteristicsContainer.Instance.HorizontalSpeed, 
-                verticalMovementAxis * PlayerCharacteristicsContainer.Instance.VerticalSpeed);
+            var maximalHorizontalSpeed = PlayerCharacteristicsContainer.Instance.HorizontalSpeed;
+            var maximalVerticalSpeed = PlayerCharacteristicsContainer.Instance.VerticalSpeed;
+
+            var force = new Vector3(horizontalMovementAxis * maximalHorizontalSpeed, 
+                verticalMovementAxis * maximalVerticalSpeed);
 
             Rigidbody.AddRelativeForce(force);
 
             var velocity = Rigidbody.linearVelocity;
-            velocity.x = Mathf.Clamp(velocity.x, -MaximalHorizontalSpeed, MaximalHorizontalSpeed);
-            velocity.y = Mathf.Clamp(velocity.y, -MaximalVerticalSpeed, MaximalVerticalSpeed);
+            velocity.x = Mathf.Clamp(velocity.x, -maximalHorizontalSpeed, maximalHorizontalSpeed);
+            velocity.y = Mathf.Clamp(velocity.y, -maximalVerticalSpeed, maximalVerticalSpeed);
 
             Rigidbody.linearVelocity = velocity;
         }

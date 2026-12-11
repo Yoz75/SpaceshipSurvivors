@@ -33,7 +33,7 @@ namespace SpS
             {
                 MovementSystem.PlayerMovementType.Straight => new PlayerStraightMovement(rigidbody),
                 MovementSystem.PlayerMovementType.Sloppy =>
-                   new PlayerSloppyMovement(rigidbody, PlayerCharacteristicsContainer.Instance.HorizontalSpeed, PlayerCharacteristicsContainer.Instance.VerticalSpeed),
+                   new PlayerSloppyMovement(rigidbody),
                 _ => throw new ArgumentException($"Unknown enum value: {MovementType}")
             };
         }
