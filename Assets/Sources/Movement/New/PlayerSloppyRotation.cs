@@ -1,15 +1,17 @@
-using SpS.MovementSystem;
+
 using UnityEngine;
 
-namespace SpS
+namespace SpS.MovementSystem
 {
-    public class PlayerRotation : IRotation
+    public class PlayerSloppyRotation : IRotation
     {
         private readonly Rigidbody2D Rigidbody;
+        private readonly float MaxRotationSpeed;
 
-        public PlayerRotation(Rigidbody2D rigidbody)
+        public PlayerSloppyRotation(Rigidbody2D rigidbody, float maxRotationSpeed)
         {
             Rigidbody = rigidbody;
+            MaxRotationSpeed = maxRotationSpeed;
         }
 
         public void Rotate()
@@ -17,8 +19,10 @@ namespace SpS
             var rotationAxis = SelectedInputAssetContainer.Instance.RotationAxisAction.action.ReadValue<float>();
             var rotation = rotationAxis * PlayerCharacteristicsContainer.Instance.RotationSpeed;
 
-            Rigidbody.angularVelocity = 0;
-            Rigidbody.transform.eulerAngles += new Vector3(0, 0, rotation);
+            Rigidbody.AddTorque(rotation);
+
+            float velocity = Rigidbody.angularVelocity;
+            velocity = Mathf.Clamp(velocity, -MaxRotationSpeed, MaxRotationSpeed);
         }
 
         public void StopRotating()

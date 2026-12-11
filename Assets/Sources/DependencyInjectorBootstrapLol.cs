@@ -17,7 +17,7 @@ namespace SpS
             // In past I used components instead of IMovable but it's a real asshole pain to add and delete a component every time
             // i love basic c# classes
             PlayerMover.Movement = new PlayerStraightMovement(PlayerRigidbody);
-            PlayerRotator.Rotation = new PlayerRotation(PlayerRigidbody);
+            PlayerRotator.Rotation = new PlayerStraightRotation(PlayerRigidbody);
         }
     }
 }
