@@ -16,12 +16,12 @@ namespace SpS.MovementSystem
 
         public void Rotate()
         {
-            const float baseAngleMultiplier = 0.25f;
+            const float baseAngleMultiplier = 1.5f;
 
             var rotationAxis = SelectedInputAssetContainer.Instance.RotationAxisAction.action.ReadValue<float>();
             var rotation = rotationAxis * PlayerCharacteristicsContainer.Instance.RotationSpeed * baseAngleMultiplier;
 
-            Rigidbody.AddTorque(rotation);
+            Rigidbody.AddTorque(rotation * Mathf.Deg2Rad * Rigidbody.inertia);
 
             float velocity = Rigidbody.angularVelocity;
             velocity = Mathf.Clamp(velocity, -MaxRotationSpeed, MaxRotationSpeed);
