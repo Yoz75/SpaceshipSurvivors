@@ -17,8 +17,7 @@ namespace SpS
             var rotationAxis = SelectedInputAssetContainer.Instance.RotationAxisAction.action.ReadValue<float>();
             var rotation = rotationAxis * PlayerCharacteristicsContainer.Instance.RotationSpeed;
 
-            Rigidbody.angularVelocity = 0;
-            Rigidbody.transform.eulerAngles += new Vector3(0, 0, rotation);
+            Rigidbody.angularVelocity = rotation;
         }
 
         public void StopRotating()
