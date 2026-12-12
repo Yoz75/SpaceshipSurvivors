@@ -9,8 +9,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ade734f7d8efbc54db4b6114ac2e5a54, type: 3}
+  m_Script: {fileID: 11500000, guid: 94346206a7689234e91bc9ee2cd32dff, type: 3}
   m_Name: ArtifactsLevel0Pool
-  m_EditorClassIdentifier: Assembly-CSharp::SpS.ItemPool
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.SingleSelectPool
   Items:
+  - {fileID: 11400000, guid: e0bdd0f820cd6874290e9eb2597b5954, type: 2}
   - {fileID: 11400000, guid: 2308c01f2aa28ca4598737b640a2f3ed, type: 2}

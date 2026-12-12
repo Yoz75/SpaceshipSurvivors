@@ -1943,7 +1943,7 @@ MonoBehaviour:
   - {fileID: 1348000998}
   PlayerXP: {fileID: 1765748642}
   Pools:
-  - Pool: {fileID: 11400000, guid: bb53884744705e74db9a7c46f86455d1, type: 2}
+  - Pool: {fileID: 11400000, guid: 746902ad05ad61a4b99f9c7f527b2df6, type: 2}
     MinXPLevel: 0
 --- !u!1 &1020080332
 GameObject:
@@ -2586,6 +2586,10 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
+    - target: {fileID: 3457629964369486574, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: DefaultItem
+      value: 
+      objectReference: {fileID: 11400000, guid: 2f313e0b4d98f284fae6122f4bef12e2, type: 2}
     - target: {fileID: 5341393771463005091, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_Name
       value: ArtifactPanel
@@ -2879,6 +2883,10 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
+    - target: {fileID: 3457629964369486574, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: DefaultItem
+      value: 
+      objectReference: {fileID: 11400000, guid: 2f313e0b4d98f284fae6122f4bef12e2, type: 2}
     - target: {fileID: 5341393771463005091, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_Name
       value: Item2Panel
@@ -605039,6 +605047,10 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
+    - target: {fileID: 3457629964369486574, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
+      propertyPath: DefaultItem
+      value: 
+      objectReference: {fileID: 11400000, guid: 2f313e0b4d98f284fae6122f4bef12e2, type: 2}
     - target: {fileID: 5341393771463005091, guid: 9c27c62782a5e454b8e1ca422e109f6d, type: 3}
       propertyPath: m_Name
       value: Item1Panel

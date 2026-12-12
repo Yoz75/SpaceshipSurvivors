@@ -11,6 +11,8 @@ namespace SpS.UI
         [SerializeField] private TMP_Text ItemName, ItemDescription;
         [SerializeField] private Button SelectButton;
 
+        [SerializeField] private Item DefaultItem;
+
         private Item SelectedItem;
 
         public void SelectMe()
@@ -20,6 +22,11 @@ namespace SpS.UI
 
         public void SetItem(Item item)
         {
+            if(item == null)
+            {
+                item = DefaultItem;
+            }
+
             ItemThumbnail.sprite = item.Thumbnail;
             ItemName.text = item.Name;
             ItemDescription.text = item.Description;

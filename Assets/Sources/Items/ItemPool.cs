@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace SpS
@@ -6,7 +7,7 @@ namespace SpS
     [CreateAssetMenu(fileName = "ItemPool", menuName = "SpS/ItemPool")]
     public class ItemPool : ScriptableObject
     {
-        [SerializeField] private Item[] Items;
+        [SerializeField] protected List<Item> Items;
 
         /// <summary>
         /// Select a random item from the pool
@@ -14,6 +15,8 @@ namespace SpS
         /// <returns></returns>
         public virtual Item? SelectRandom()
         {
+            if(Items.Count == 0) return null;
+
             // I'd cache it but nuh, it's not too perfomance-consuming now
             int maxWeight = 0;
             foreach(var item in Items)
