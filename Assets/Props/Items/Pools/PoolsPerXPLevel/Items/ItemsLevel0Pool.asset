@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ade734f7d8efbc54db4b6114ac2e5a54, type: 3}
   m_Name: ItemsLevel0Pool
   m_EditorClassIdentifier: Assembly-CSharp::SpS.ItemPool
-  Items:
-  - {fileID: 11400000, guid: bb0a3fc3cc41f8641ad25d9bca6f3922, type: 2}
-  - {fileID: 11400000, guid: 7d2fe4fd961353246ac6347b8c126c71, type: 2}
+  RealItems:
   - {fileID: 11400000, guid: 02731832f262c194b99055ca463a79bd, type: 2}
+  - {fileID: 11400000, guid: 7d2fe4fd961353246ac6347b8c126c71, type: 2}
+  - {fileID: 11400000, guid: bb0a3fc3cc41f8641ad25d9bca6f3922, type: 2}

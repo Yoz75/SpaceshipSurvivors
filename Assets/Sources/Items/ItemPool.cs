@@ -1,5 +1,7 @@
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 namespace SpS
 {
@@ -7,7 +9,18 @@ namespace SpS
     [CreateAssetMenu(fileName = "ItemPool", menuName = "SpS/ItemPool")]
     public class ItemPool : ScriptableObject
     {
-        [SerializeField] protected List<Item> Items;
+        [SerializeField] private List<Item> RealItems;
+
+        protected List<Item> Items = new();
+
+        private void OnEnable()
+        {
+            Items.Clear();
+            foreach(var item in RealItems)
+            {
+                Items.Add(item);
+            }
+        }
 
         /// <summary>
         /// Select a random item from the pool

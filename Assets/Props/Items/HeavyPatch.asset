@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpS.PropsItem
   Thumbnail: {fileID: 772069115, guid: 53f5199ded9d5ee4ebc9e3e33cb98814, type: 3}
   Name: Heavy patch
-  Rarity: 0
+  Rarity: 1
   Description: A heavy patch for your spaceship. Heals 50HP
   PlayerHorizontalSpeed: 0
   PlayerVerticalSpeed: 0
