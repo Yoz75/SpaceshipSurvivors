@@ -5,7 +5,6 @@ using SpS.Extensions;
 
 namespace SpS
 {
-    [RequireComponent(typeof(Rigidbody2D))]
     public class MeleeAttack : Attack
     {
         [SerializeField] private LayerMask AttackMask;

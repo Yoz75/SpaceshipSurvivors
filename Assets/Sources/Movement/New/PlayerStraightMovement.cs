@@ -12,7 +12,7 @@ namespace SpS.MovementSystem
             Rigidbody = rigidbody;
         }
 
-        public void Move()
+        public void Move(float deltaTime)
         {
             var verticalMovementAxis = SelectedInputAssetContainer.Instance.VerticalMovementAxisAction.action.ReadValue<float>();
             var horizontalMovementAxis = SelectedInputAssetContainer.Instance.HorizontalMovementAxisAction.action.ReadValue<float>();

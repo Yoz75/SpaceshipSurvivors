@@ -8,8 +8,9 @@ namespace SpS.MovementSystem
     {
         /// <summary>
         /// Move this something
-        /// </summary>
-        public void Move();
+        /// </summary>\
+        /// <param name="deltaTime">the time went since previous call</param>
+        public void Move(float deltaTime);
 
         /// <summary>
         /// Stop moving this something if it moves

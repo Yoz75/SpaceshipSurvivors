@@ -13,7 +13,7 @@ namespace SpS.MovementSystem
 
 namespace SpS
 {
-    [CreateAssetMenu(menuName = "SpS/Artifacts/Actions/PlayerMovementReplaceAction")]
+    [CreateAssetMenu(menuName = "SpS/Artifacts/Actions/Player Movement Replace Action")]
     public class PlayerMovementReplaceArtifactAction : ArtifactAction
     {
         [SerializeField] MovementSystem.PlayerMovementType MovementType;

@@ -3,13 +3,13 @@ using UnityEngine;
 
 namespace SpS.MovementSystem
 {
-    public sealed class Mover : MonoBehaviour
+    public class Mover : MonoBehaviour
     {
         public IMovement Movement;
 
         private bool IsPaused;
 
-        private void Start()
+        protected virtual void Start()
         {
             GameState.Instance.StateChanged += (state) =>
             {
@@ -24,7 +24,7 @@ namespace SpS.MovementSystem
             };
         }
 
-        private void FixedUpdate()
+        protected virtual void FixedUpdate()
         {
             if(IsPaused)
             {
@@ -32,7 +32,7 @@ namespace SpS.MovementSystem
             }
             else
             {
-                Movement.Move();
+                Movement.Move(Time.fixedDeltaTime);
             }
         }
     }

@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace SpS.MovementSystem
 {
-    public sealed class Rotator : MonoBehaviour
+    public class Rotator : MonoBehaviour
     {
         public IRotation Rotation;
         private bool IsPaused;
