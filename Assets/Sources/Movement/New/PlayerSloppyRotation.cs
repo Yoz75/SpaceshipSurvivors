@@ -32,5 +32,10 @@ namespace SpS.MovementSystem
         {
             Rigidbody.angularVelocity = 0;
         }
+
+        public void Dispose()
+        {
+
+        }
     }
 }

@@ -1,10 +1,12 @@
 
+using System;
+
 namespace SpS.MovementSystem
 {
     /// <summary>
     /// Something that can move
     /// </summary>
-    public interface IMovement
+    public interface IMovement : IDisposable
     {
         /// <summary>
         /// Move this something

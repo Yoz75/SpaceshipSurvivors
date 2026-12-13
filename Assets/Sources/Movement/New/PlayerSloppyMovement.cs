@@ -36,5 +36,10 @@ namespace SpS
         {
             Rigidbody.linearVelocity = Vector2.zero;
         }
+
+        public void Dispose()
+        {
+
+        }
     }
 }

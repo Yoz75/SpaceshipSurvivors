@@ -24,5 +24,10 @@ namespace SpS
         {
             Rigidbody.angularVelocity = 0;
         }
+
+        public void Dispose()
+        {
+
+        }
     }
 }

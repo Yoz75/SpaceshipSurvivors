@@ -31,5 +31,10 @@ namespace SpS.MovementSystem
         {
             // our body doesn't move outside move method
         }
+
+        public void Dispose()
+        {
+
+        }
     }
 }
