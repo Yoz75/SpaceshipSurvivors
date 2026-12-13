@@ -3407,6 +3407,15 @@ MonoBehaviour:
       EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
     SpawnCooldown: 7.5
     StageTime: 30
+  - Enemies:
+    - Weight_: 50
+      EnemyPrefab: {fileID: 5841290379217031081, guid: 7a35fefd4385a154289208b88b29aae4, type: 3}
+    - Weight_: 25
+      EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
+    - Weight_: 25
+      EnemyPrefab: {fileID: 7293539173352176049, guid: 3dbb4abfefa1b884ca5c33ff01ee0505, type: 3}
+    SpawnCooldown: 7.5
+    StageTime: 30
 --- !u!1 &1620529093
 GameObject:
   m_ObjectHideFlags: 0

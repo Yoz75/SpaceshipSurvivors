@@ -281,7 +281,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 49baa724f17a6784bb6af8747943d09e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpS.RangedAttackerMovement
-  Range: 5
+  Range: 3.5
   Tolerance: 3
   TargetTag: Player
 --- !u!114 &2064617009839917537
