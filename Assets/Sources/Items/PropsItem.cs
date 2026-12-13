@@ -49,13 +49,9 @@ namespace SpS
 
         private void UpdatePlayerAttachCharacteristics()
         {
-            foreach(var blaster in PlayerBlasters)
-            {
-                var props = blaster.GetProps();
-                props.Damage += PlayerDamage;
-                props.Cooldown -= PlayerAttackCooldownDecrease;
-                props.Cooldown = Mathf.Clamp(props.Cooldown, MinPlayerAttackCooldown, float.MaxValue);
-            }
+            ref float cooldown = ref PlayerCharacteristicsContainer.Instance.PlayerAtackCooldown;
+            cooldown -= PlayerAttackCooldownDecrease;
+            cooldown = Mathf.Clamp(cooldown, MinPlayerAttackCooldown, float.MaxValue);            
         }
     }
 }

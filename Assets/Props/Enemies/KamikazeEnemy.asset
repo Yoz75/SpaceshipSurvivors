@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: KamikazeEnemy
   m_EditorClassIdentifier: Assembly-CSharp::SpS.EnemyProps
   AttackCooldown: 0.1
-  AttackDamage: 10
+  AttackDamage: 20
   MovementSpeed: 3

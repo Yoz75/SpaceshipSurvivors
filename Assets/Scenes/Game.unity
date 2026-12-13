@@ -265,7 +265,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 39350047}
-  - component: {fileID: 39350049}
   - component: {fileID: 39350048}
   m_Layer: 7
   m_Name: RightGun
@@ -298,29 +297,18 @@ MonoBehaviour:
   m_GameObject: {fileID: 39350046}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 417ec8aa275f70149b36373997adc2aa, type: 3}
+  m_Script: {fileID: 11500000, guid: c55dab06d2c87fe4891387daf6b189cf, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpS.RangedAttack
-  Props: {fileID: 11400000, guid: 73cf379b8238559409f03e83b054a6f4, type: 2}
-  OnAttacked:
-    m_PersistentCalls:
-      m_Calls: []
-  BulletPrefab: {fileID: 2293786107876792660, guid: 044e5677962c7994d8f76d231fffba90, type: 3}
---- !u!114 &39350049
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 39350046}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6473ad5f0fa749341abbd991aaab466f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpS.PlayerAttacker
-  Props: {fileID: 11400000, guid: 374482c639ecf22448de531fd089e568, type: 2}
-  AttackAction: {fileID: 8581803916048230446, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  Attack: {fileID: 39350048}
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.AttackSystem.BootstrapAttacker
+  AttackType: 2
+  Damage: 0
+  Range: 0
+  FireRate: 0
+  LaserRenderer: {fileID: 0}
+  Prefab: {fileID: 2293786107876792660, guid: 044e5677962c7994d8f76d231fffba90, type: 3}
+  DamageLayerMask:
+    serializedVersion: 2
+    m_Bits: 256
 --- !u!1 &73210612
 GameObject:
   m_ObjectHideFlags: 0
@@ -719,6 +707,7 @@ MonoBehaviour:
   VerticalMovementAxisAction_: {fileID: 5242350607498745026, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   HorizontalMovementAxisAction_: {fileID: 6136311677489897649, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   RotationAxisAction_: {fileID: -2107107675145231959, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  AttackAction_: {fileID: 8581803916048230446, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
 --- !u!1 &201330284
 GameObject:
   m_ObjectHideFlags: 0
@@ -1423,8 +1412,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 654977550}
-  - component: {fileID: 654977552}
-  - component: {fileID: 654977553}
+  - component: {fileID: 654977551}
   m_Layer: 7
   m_Name: LeftGun
   m_TagString: PlayerBlasters
@@ -1447,7 +1435,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1765748632}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &654977552
+--- !u!114 &654977551
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1456,29 +1444,18 @@ MonoBehaviour:
   m_GameObject: {fileID: 654977549}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6473ad5f0fa749341abbd991aaab466f, type: 3}
+  m_Script: {fileID: 11500000, guid: c55dab06d2c87fe4891387daf6b189cf, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpS.PlayerAttacker
-  Props: {fileID: 11400000, guid: 374482c639ecf22448de531fd089e568, type: 2}
-  AttackAction: {fileID: 8581803916048230446, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  Attack: {fileID: 654977553}
---- !u!114 &654977553
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 654977549}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 417ec8aa275f70149b36373997adc2aa, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpS.RangedAttack
-  Props: {fileID: 0}
-  OnAttacked:
-    m_PersistentCalls:
-      m_Calls: []
-  BulletPrefab: {fileID: 2293786107876792660, guid: 044e5677962c7994d8f76d231fffba90, type: 3}
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.AttackSystem.BootstrapAttacker
+  AttackType: 2
+  Damage: 0
+  Range: 0
+  FireRate: 0
+  LaserRenderer: {fileID: 0}
+  Prefab: {fileID: 2293786107876792660, guid: 044e5677962c7994d8f76d231fffba90, type: 3}
+  DamageLayerMask:
+    serializedVersion: 2
+    m_Bits: 256
 --- !u!1 &683620853
 GameObject:
   m_ObjectHideFlags: 0
@@ -2200,6 +2177,7 @@ MonoBehaviour:
   HorizontalSpeed: 2.5
   VerticalSpeed: 2.5
   RotationSpeed: 120
+  PlayerAtackCooldown: 0.5
 --- !u!1 &1228699058
 GameObject:
   m_ObjectHideFlags: 0

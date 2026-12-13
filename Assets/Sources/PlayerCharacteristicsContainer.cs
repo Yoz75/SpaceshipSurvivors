@@ -13,6 +13,7 @@ namespace SpS
 
         public float HorizontalSpeed, VerticalSpeed;
         public float RotationSpeed;
+        public float PlayerAtackCooldown;
 
         public IReadOnlyCollection<string> PlayerArtifacts => PlayerArtifacts_;
 
