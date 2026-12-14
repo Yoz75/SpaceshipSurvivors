@@ -2,21 +2,12 @@ using SpS.MovementSystem;
 using System;
 using UnityEngine;
 
-namespace SpS.MovementSystem
-{
-    public enum PlayerMovementType
-    {
-        Straight = 0,
-        Sloppy
-    }
-}
-
 namespace SpS
 {
     [CreateAssetMenu(menuName = "SpS/Artifacts/Actions/Player Movement Replace Action")]
     public class PlayerMovementReplaceArtifactAction : ArtifactAction
     {
-        [SerializeField] MovementSystem.PlayerMovementType MovementType;
+        [SerializeField] MovementType MovementType;
 
         public override void Activate()
         {
@@ -31,10 +22,10 @@ namespace SpS
             var rigidbody = player.GetComponent<Rigidbody2D>();
             player.GetComponent<Mover>().Movement = MovementType switch
             {
-                MovementSystem.PlayerMovementType.Straight => new PlayerStraightMovement(rigidbody),
-                MovementSystem.PlayerMovementType.Sloppy =>
+                MovementType.Straight => new PlayerStraightMovement(rigidbody),
+                MovementType.Sloppy =>
                    new PlayerSloppyMovement(rigidbody),
-                _ => throw new ArgumentException($"Unknown enum value: {MovementType}")
+                _ => throw new ArgumentException($"Unknown or unsupported player movement type: {MovementType}")
             };
         }
     }

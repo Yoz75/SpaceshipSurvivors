@@ -2,21 +2,12 @@ using SpS.MovementSystem;
 using System;
 using UnityEngine;
 
-namespace SpS.MovementSystem
-{
-    public enum PlayerRotationType
-    {
-        Straight = 0,
-        Sloppy
-    }
-}
-
 namespace SpS
 {
     [CreateAssetMenu(menuName = "SpS/Artifacts/Actions/Player Rotation Replace Action")]
     public class PlayerRotationReplaceArtifactAction : ArtifactAction
     {
-        [SerializeField] PlayerRotationType RotationType;
+        [SerializeField] RotationType RotationType;
 
         public override void Activate()
         {
@@ -31,10 +22,10 @@ namespace SpS
             var rigidbody = player.GetComponent<Rigidbody2D>();
             player.GetComponent<Rotator>().Rotation= RotationType switch
             {
-                PlayerRotationType.Straight => new PlayerStraightRotation(rigidbody),
-                PlayerRotationType.Sloppy =>
+                RotationType.Straight => new PlayerStraightRotation(rigidbody),
+                RotationType.Sloppy =>
                    new PlayerSloppyRotation(rigidbody),
-                _ => throw new ArgumentException($"Unknown enum value: {RotationType}")
+                _ => throw new ArgumentException($"Unknown or unsupported player rotation type: {RotationType}")
             };
         }
     }
