@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: DefaultPlayerBullets
   m_EditorClassIdentifier: Assembly-CSharp::SpS.BulletProps
   Speed: 10
-  Damage: 50
+  Damage: 15
   ExplosionRadius: 1
   AliveTime: 10
