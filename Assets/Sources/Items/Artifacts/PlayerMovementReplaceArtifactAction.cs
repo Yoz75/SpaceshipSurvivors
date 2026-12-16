@@ -23,8 +23,7 @@ namespace SpS
             player.GetComponent<Mover>().Movement = MovementType switch
             {
                 MovementType.Straight => new PlayerStraightMovement(rigidbody),
-                MovementType.Sloppy =>
-                   new PlayerSloppyMovement(rigidbody),
+                MovementType.Sloppy => new PlayerSloppyMovement(rigidbody),
                 _ => throw new ArgumentException($"Unknown or unsupported player movement type: {MovementType}")
             };
         }
