@@ -4038,7 +4038,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  ExperiencePerLevel: 1e0000002d0000005000000078000000b40000000e010000950100006002000090030000
+  ExperiencePerLevel: 3c0000005a00000087000000cb00000031010000ca010000af020000070400000b060000
 --- !u!114 &1765748643
 MonoBehaviour:
   m_ObjectHideFlags: 0
