@@ -141,7 +141,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cbc2838abde04ac45a4905818372da65
+      spriteID: 082da3f658c9dfc4b9dc641441b2adcc
       internalID: -6322841899982183920
       vertices: []
       indices: 
@@ -163,7 +163,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 163a44af5f995c04585c702e23eca2a6
+      spriteID: be42eb7e404fe8040ba2b67ba07cc45b
       internalID: 785704238
       vertices: []
       indices: 
@@ -185,8 +185,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9649c8d3406013845ae5659d9a453c69
+      spriteID: d362ede286e074642843beb272ef703e
       internalID: 1257757681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artifacts_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f66359710a0f3b4d93801372e588e43
+      internalID: 446853492
       vertices: []
       indices: 
       edges: []
@@ -212,6 +234,7 @@ TextureImporter:
       Artifacts_0: -6322841899982183920
       Artifacts_1: 785704238
       Artifacts_2: 1257757681
+      Artifacts_3: 446853492
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

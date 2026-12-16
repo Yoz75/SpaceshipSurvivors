@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07c052a72075fa142ba5e84acce9a762, type: 3}
+  m_Name: MrProtectorBuddy
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.Artifact
+  Thumbnail: {fileID: 446853492, guid: b24f0d3d70ff3284c817495aed5aef90, type: 3}
+  Name: Mr. Protector
+  Rarity: 1
+  Description: Blocks bullets and melee attacks. Destroyed after several hits.
+  PlayerHorizontalSpeed: 0
+  PlayerVerticalSpeed: 0
+  PlayerRotationSpeed: 0
+  PlayerDamage: 0
+  PlayerAttackCooldownDecrease: 0
+  PlayerHeal: 0
+  PlayerMaxHPIncrease: 0
+  Id_: SpS_MrProtectorBuddy
+  Actions:
+  - {fileID: 11400000, guid: 5cf10e6367ad8de4c8643d2a222c8e9a, type: 2}

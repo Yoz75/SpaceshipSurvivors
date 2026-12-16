@@ -207,7 +207,7 @@ MonoBehaviour:
         m_CallState: 2
   AttackMask:
     serializedVersion: 2
-    m_Bits: 247
+    m_Bits: 1271
 --- !u!114 &6037234113915685930
 MonoBehaviour:
   m_ObjectHideFlags: 0
