@@ -15,4 +15,3 @@ MonoBehaviour:
   RealItems:
   - {fileID: 11400000, guid: 02731832f262c194b99055ca463a79bd, type: 2}
   - {fileID: 11400000, guid: 7d2fe4fd961353246ac6347b8c126c71, type: 2}
-  - {fileID: 11400000, guid: bb0a3fc3cc41f8641ad25d9bca6f3922, type: 2}

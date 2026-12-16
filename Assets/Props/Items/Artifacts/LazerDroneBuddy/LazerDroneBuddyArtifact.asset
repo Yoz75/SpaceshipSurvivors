@@ -24,6 +24,6 @@ MonoBehaviour:
   PlayerAttackCooldownDecrease: 0
   PlayerHeal: 0
   PlayerMaxHPIncrease: 0
-  Id_: SpS_LazerDronebuddy
+  Id_: SpS_LazerDroneBuddy
   Actions:
   - {fileID: 11400000, guid: 205f304a38049694dbc75176ebe8ab5f, type: 2}

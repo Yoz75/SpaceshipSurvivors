@@ -129,7 +129,7 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: Artifacts
     originalName: 
-    pivot: {x: 1.2711865, y: -1}
+    pivot: {x: 0.82417583, y: -1}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -137,7 +137,7 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 59
+      width: 91
       height: 32
     spriteID: dcb3579b92a6d204081f894dfed32594
     spriteBone: []
@@ -169,7 +169,7 @@ ScriptedImporter:
       cellRect:
         x: 5
         y: 32
-        width: 59
+        width: 91
         height: 32
       spriteId: dcb3579b92a6d204081f894dfed32594
     linkedCells: []

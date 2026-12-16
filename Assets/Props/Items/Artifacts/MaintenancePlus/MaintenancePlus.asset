@@ -9,18 +9,19 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 13c2eb9e4155c9d4890702d8d6cb78d9, type: 3}
-  m_Name: Cleaning
-  m_EditorClassIdentifier: Assembly-CSharp::SpS.PropsItem
-  Thumbnail: {fileID: 622188474, guid: 53f5199ded9d5ee4ebc9e3e33cb98814, type: 3}
-  Name: Cleaning
-  Rarity: 0
-  Description: Professional dry cleaning of your ship. It will shine! + 30 max HP,
-    full health
+  m_Script: {fileID: 11500000, guid: 07c052a72075fa142ba5e84acce9a762, type: 3}
+  m_Name: MaintenancePlus
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.Artifact
+  Thumbnail: {fileID: 1257757681, guid: b24f0d3d70ff3284c817495aed5aef90, type: 3}
+  Name: Maintenance+
+  Rarity: 2
+  Description: Your spaceship will shine! +30 MAX HP, Full health
   PlayerHorizontalSpeed: 0
   PlayerVerticalSpeed: 0
   PlayerRotationSpeed: 0
   PlayerDamage: 0
   PlayerAttackCooldownDecrease: 0
-  PlayerHeal: 99999
+  PlayerHeal: 9999999
   PlayerMaxHPIncrease: 30
+  Id_: SPS_MaintenancePlus
+  Actions: []
