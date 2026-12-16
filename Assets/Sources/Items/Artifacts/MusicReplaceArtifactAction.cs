@@ -4,6 +4,7 @@ using UnityEngine;
 
 namespace SpS
 {
+    [CreateAssetMenu(menuName ="SpS/Artifacts/Actions/Music Replace Action")]
     public class MusicReplaceArtifactAction : ArtifactAction
     {
         [SerializeField] private string MusicPlayerTag;
