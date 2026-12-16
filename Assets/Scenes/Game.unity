@@ -3923,7 +3923,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51b28ad7e4589bb4eb002f1fd8f791af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpS.Health
-  Props: {fileID: 11400000, guid: b33c5e55827c67347b6eb7678c0707c6, type: 2}
+  MaxValue_: 100
+  Value_: 100
   OnDied_:
     m_PersistentCalls:
       m_Calls:

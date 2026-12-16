@@ -4,37 +4,39 @@ using UnityEngine.Events;
 
 namespace SpS
 {
-    public class Health : PropsHolder<HealthProps>
+    public class Health : MonoBehaviour
     {
+        [SerializeField] private float MaxValue_;
+        [SerializeField] private float Value_;
         [SerializeField] private UnityEvent OnDied_;
+
         public UnityEvent OnDied
         {
             get => OnDied_;
             private set => OnDied_ = value;
         }
 
-        public float Value
-        {
-            get;
-            private set;
-        }
-
-        public float MaxValue => Props.MaxHealth;
+        public float Value => Value_;
+        public float MaxValue => MaxValue_;
 
         public void SetMaxHP(float hp)
         {
-            Props.MaxHealth = hp;
+            MaxValue_ = hp;
+            if(Value_ > MaxValue_)
+            {
+                Value_ = MaxValue_;
+            }
         }
 
         public void DealDamage(float damage)
         {
-            Value -= damage;
+            Value_ -= damage;
             ClampHealth();
         }
 
         public void Heal(float health)
         {
-            Value += health;
+            Value_ += health;
             ClampHealth();
         }
 
@@ -42,19 +44,13 @@ namespace SpS
         {
             if(Value <= 0)
             {
-                Value = 0;
+                Value_ = 0;
                 OnDied.Invoke();
             }
-            else if(Value > Props.MaxHealth)
+            else if(Value > MaxValue_)
             {
-                Value = Props.MaxHealth;
+                Value_ = MaxValue_;
             }
-        }
-
-
-        private void Start()
-        {
-            Value = Props.InitHealth;
         }
     }
 }
