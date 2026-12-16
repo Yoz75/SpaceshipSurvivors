@@ -57,7 +57,9 @@ namespace SpS
         {
             while(true)
             {
+                yield return new WaitForSeconds(SelectedStage.SpawnCooldown);
                 while(IsPaused) yield return null;
+
                 WeightedEnemy enemyPrefab = WeightedSelect<List<WeightedEnemy>, WeightedEnemy>.SelectRandom(SelectedStage.Enemies);
 
                 GameObject enemy = Instantiate(enemyPrefab.EnemyPrefab, Target.position, Target.rotation);
@@ -65,7 +67,6 @@ namespace SpS
                 Vector2 position = center + UnityEngine.Random.onUnitCircle * SpawnRadius;
 
                 enemy.transform.position = position;
-                yield return new WaitForSeconds(SelectedStage.SpawnCooldown);
             }
         }
 
