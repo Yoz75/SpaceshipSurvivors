@@ -9,6 +9,7 @@ TagManager:
   - Enemy
   - PlayerBlasters
   - DeathSoundPlayer
+  - MusicPlayer
   layers:
   - Default
   - TransparentFX

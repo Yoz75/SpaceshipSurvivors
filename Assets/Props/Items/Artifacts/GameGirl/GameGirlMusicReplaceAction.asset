@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4565e9b70232da409edb739e4c45bbb, type: 3}
+  m_Name: GameGirlMusicReplaceAction
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.MusicReplaceArtifactAction
+  MusicPlayerTag: MusicPlayer
+  Clips:
+  - {fileID: 8300000, guid: 765d8683e2f2d984c94e3d8f09c31874, type: 3}
+  - {fileID: 8300000, guid: 6fa0c3e2f60214d46867e191baa7e2df, type: 3}
+  - {fileID: 8300000, guid: 00e56c3f8e121e845ada1171b76b986b, type: 3}
