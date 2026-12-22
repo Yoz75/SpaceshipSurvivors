@@ -706,7 +706,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SelectedInputAssetContainer
   VerticalMovementAxisAction_: {fileID: 5242350607498745026, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   HorizontalMovementAxisAction_: {fileID: 6136311677489897649, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  RotationAxisAction_: {fileID: -2107107675145231959, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  RotationAxisAction_: {fileID: -7428805969074165370, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   AttackAction_: {fileID: 8581803916048230446, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
 --- !u!1 &201330284
 GameObject:
@@ -4114,6 +4114,7 @@ MonoBehaviour:
   Type: 0
   TargetTag: 
   RotationSpeed: 0
+  CameraTag: MainCamera
 --- !u!1 &1891537498
 GameObject:
   m_ObjectHideFlags: 0

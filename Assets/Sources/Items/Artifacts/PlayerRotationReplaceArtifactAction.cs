@@ -7,6 +7,7 @@ namespace SpS
     [CreateAssetMenu(menuName = "SpS/Artifacts/Actions/Player Rotation Replace Action")]
     public class PlayerRotationReplaceArtifactAction : ArtifactAction
     {
+        [SerializeField] private string CameraTag;
         [SerializeField] RotationType RotationType;
 
         public override void Activate()
@@ -22,7 +23,7 @@ namespace SpS
             var rigidbody = player.GetComponent<Rigidbody2D>();
             player.GetComponent<Rotator>().Rotation= RotationType switch
             {
-                RotationType.Straight => new PlayerStraightRotation(rigidbody),
+                RotationType.Straight => new PlayerStraightRotation(rigidbody, GameObject.FindGameObjectWithTag("CameraTag").GetComponent<Camera>()),
                 RotationType.Sloppy =>
                    new PlayerSloppyRotation(rigidbody),
                 _ => throw new ArgumentException($"Unknown or unsupported player rotation type: {RotationType}")

@@ -20,6 +20,9 @@ namespace SpS.MovementSystem
         [Tooltip(tooltip: "Rotation speed. Ignored if movement type doesn't support this field.")]
         [SerializeField] float RotationSpeed;
 
+        [Tooltip(tooltip: "Used camera tag. Ignored if movement type doesn't support this field.")]
+        [SerializeField] string CameraTag;
+
         private void Awake()
         {
             GameObject target = null!;
@@ -31,7 +34,7 @@ namespace SpS.MovementSystem
             Rigidbody2D? rigidbody = GetComponent<Rigidbody2D>();
             Rotation = Type switch
             {
-                RotationType.Straight => new PlayerStraightRotation(rigidbody),
+                RotationType.Straight => new PlayerStraightRotation(rigidbody, GameObject.FindGameObjectWithTag(CameraTag).GetComponent<Camera>()),
                 RotationType.Sloppy => new PlayerSloppyRotation(rigidbody),
                 _ => throw new ArgumentException($"Unknown movement type: {Type}"),
             };
