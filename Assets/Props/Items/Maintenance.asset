@@ -19,7 +19,7 @@ MonoBehaviour:
     rotation speed. Heals you by 10HP
   PlayerHorizontalSpeed: 0.1
   PlayerVerticalSpeed: 0.1
-  PlayerRotationSpeed: 0.1
+  PlayerRotationSpeed: 15
   PlayerDamage: 0
   PlayerAttackCooldownDecrease: 0
   PlayerHeal: 10
