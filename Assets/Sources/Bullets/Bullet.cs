@@ -1,19 +1,33 @@
 using CSC;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.IO.LowLevel.Unsafe;
 using UnityEngine;
 using UnityEngine.Events;
 namespace SpS
 {
+#nullable enable
     [RequireComponent(typeof(Rigidbody2D))]
-    public class Bullet : PropsHolder<BulletProps>
+    public class Bullet : MonoBehaviour
     {
+        [SerializeField] private float Speed_;
+        [SerializeField] private float Damage_;
+        [SerializeField] private float AliveTime_;
+
         [SerializeField] private UnityEvent OnHit;
         [SerializeField] private string CreatorTag = "Player";
+
         private Rigidbody2D Rigidbody;
-        private const int DeathRaysCount = 24;
 
         private bool IsPaused;
+
+        public float Speed => Speed;
+        public float Damage
+        {
+            get => Damage_;
+            set => Damage_ = value;
+        }
+        public float AliveTime => AliveTime_;
 
         private void Start()
         {
@@ -45,51 +59,33 @@ namespace SpS
                 return;
             }
 
-            Rigidbody.linearVelocity = transform.up * Props.Speed;            
+            Rigidbody.linearVelocity = transform.up * Speed_;            
         }
 
         private IEnumerator DieCoroutine()
         {
-            yield return new WaitForSeconds(Props.AliveTime);
+            yield return new WaitForSeconds(AliveTime_);
             Destroy(gameObject);
         }
 
         private void OnTriggerEnter2D(Collider2D collision)
         {
             OnHit.Invoke();
-            Explode();
-        }
-
-        private void Explode()
-        {
-            HashSet<Health> healthesToDamage = new();
-            const float angleStep = 360 / DeathRaysCount;
-
-            for(int i = 0; i < DeathRaysCount; i++)
-            {
-                float angle = i * angleStep * Mathf.Rad2Deg;
-                Vector2 direction = new(Mathf.Cos(angle), Mathf.Sin(angle));
-
-                RaycastHit2D[] hits = Physics2D.RaycastAll(transform.position, direction, Props.ExplosionRadius);
-
-                foreach(var hit in hits)
-                {
-                    if(!hit) continue;
-
-                    Health health = hit.collider.GetComponent<Health>();
-                    if(health == null) continue;
-
-                    healthesToDamage.Add(health);
-                }
-            }
-
-            foreach(var health in healthesToDamage)
-            {
-                if(health.CompareTag(CreatorTag)) continue;
-                health.DealDamage(Props.Damage);
-            }
-
+            collision.gameObject.TryGetComponent<Health>(out var health);
+            DealDamage(health);
             Destroy(gameObject);
         }
+        
+        /// <summary>
+        /// Deal damage when a bullet hit something.
+        /// </summary>
+        /// <param name="health">The <see cref="Health"/>, witch was hitten by the bullet. Null if bullet hit something else</param>
+        protected virtual void DealDamage(Health? health)
+        {
+            if(health == null) return;
+
+            health.DealDamage(Damage_);
+        }
     }
+#nullable restore
 }

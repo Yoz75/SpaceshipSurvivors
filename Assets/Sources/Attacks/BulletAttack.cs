@@ -12,7 +12,7 @@ namespace SpS
             bullet.transform.position = transform.position;
             bullet.transform.rotation = transform.rotation;
 
-            var bulletProps = bullet.GetComponent<Bullet>().GetProps();
+            var bulletProps = bullet.GetComponent<Bullet>();
             bulletProps.Damage = damage;
 
             return true;

@@ -134,7 +134,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b358f67c6ee150479c2862fdf5f71a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpS.Bullet
-  Props: {fileID: 11400000, guid: 2648868149427444c8183289d72711ff, type: 2}
+  Speed_: 10
+  Damage_: 15
+  AliveTime_: 10
   OnHit:
     m_PersistentCalls:
       m_Calls:

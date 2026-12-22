@@ -34,8 +34,12 @@ namespace SpS.AttackSystem
         private void Attack()
         {
             var instance = Object.Instantiate(Prefab);
-            instance.transform.position = Origin.transform.position;
-            instance.transform.rotation = Origin.rotation;
+            instance.transform.SetPositionAndRotation(Origin.transform.position, Origin.rotation);
+
+            if(instance.TryGetComponent<Bullet>(out var bullet))
+            {
+                bullet.Damage = PlayerCharacteristicsContainer.Instance.PlayerDamage;
+            }
         }
 
         public void Dispose()
