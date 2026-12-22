@@ -23,9 +23,9 @@ namespace SpS
             var rigidbody = player.GetComponent<Rigidbody2D>();
             player.GetComponent<Rotator>().Rotation= RotationType switch
             {
-                RotationType.Straight => new PlayerStraightRotation(rigidbody, GameObject.FindGameObjectWithTag("CameraTag").GetComponent<Camera>()),
+                RotationType.Straight => new PlayerStraightRotation(rigidbody, GameObject.FindGameObjectWithTag(CameraTag).GetComponent<Camera>()),
                 RotationType.Sloppy =>
-                   new PlayerSloppyRotation(rigidbody, GameObject.FindGameObjectWithTag("CameraTag").GetComponent<Camera>()),
+                   new PlayerSloppyRotation(rigidbody, GameObject.FindGameObjectWithTag(CameraTag).GetComponent<Camera>()),
                 _ => throw new ArgumentException($"Unknown or unsupported player rotation type: {RotationType}")
             };
         }
