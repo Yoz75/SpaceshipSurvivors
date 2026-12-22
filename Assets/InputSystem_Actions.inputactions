@@ -186,7 +186,7 @@
                 {
                     "name": "negative",
                     "id": "818edf84-c7a8-40e3-b713-78580bb5f6b7",
-                    "path": "<Keyboard>/q",
+                    "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -197,7 +197,7 @@
                 {
                     "name": "positive",
                     "id": "573d376b-9ba9-4604-8852-ffcc3a814736",
-                    "path": "<Keyboard>/e",
+                    "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

@@ -31,7 +31,7 @@ namespace SpS.MovementSystem
             }
             else
             {
-                Rotation.Rotate();
+                Rotation.Rotate(Time.fixedDeltaTime);
             }
         }
     }

@@ -35,7 +35,7 @@ namespace SpS.MovementSystem
             Rotation = Type switch
             {
                 RotationType.Straight => new PlayerStraightRotation(rigidbody, GameObject.FindGameObjectWithTag(CameraTag).GetComponent<Camera>()),
-                RotationType.Sloppy => new PlayerSloppyRotation(rigidbody),
+                RotationType.Sloppy => new PlayerSloppyRotation(rigidbody, GameObject.FindGameObjectWithTag(CameraTag).GetComponent<Camera>()),
                 _ => throw new ArgumentException($"Unknown movement type: {Type}"),
             };
         }

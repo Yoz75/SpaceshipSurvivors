@@ -1,5 +1,4 @@
 using SpS.MovementSystem;
-using Unity.VisualScripting;
 using UnityEngine;
 
 namespace SpS
@@ -15,7 +14,7 @@ namespace SpS
             Camera = camera;
         }
 
-        public void Rotate()
+        public void Rotate(float deltaTime)
         {
             var mouseScreenPosition = SelectedInputAssetContainer.Instance.RotationAxisAction.action.ReadValue<Vector2>();
             var mouseWorldPosition = (Vector2)Camera.ScreenToWorldPoint(mouseScreenPosition);

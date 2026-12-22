@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 5533071236908525563}
   - component: {fileID: 1291458931095635429}
   - component: {fileID: 8432527139584209123}
-  - component: {fileID: 8969044168510131718}
   m_Layer: 0
   m_Name: BulletExplosion
   m_TagString: Untagged
@@ -30,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -51,7 +50,7 @@ MonoBehaviour:
   - Event:
       m_PersistentCalls:
         m_Calls: []
-    Delay: 2
+    Delay: 1
   - Event:
       m_PersistentCalls:
         m_Calls:
@@ -139,22 +138,3 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &8969044168510131718
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7111645213762007598}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b0a2dd19195cf4a48b9eaf40a6728d73, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: com.yoz75.csc::CSC.Animator
-  IsRepeating: 0
-  IsStartAtLoad: 1
-  Animation:
-  - Sprite: {fileID: 21300000, guid: 665863cae0b03bf4c86f976aa9d7a224, type: 3}
-    FrameTime: 0.5
-  - Sprite: {fileID: 21300000, guid: a4310821445d0bf4ba6007cb2096f4e4, type: 3}
-    FrameTime: 0.75

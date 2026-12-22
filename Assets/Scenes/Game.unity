@@ -2176,7 +2176,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpS.PlayerCharacteristicsContainer
   HorizontalSpeed: 2.5
   VerticalSpeed: 2.5
-  RotationSpeed: 120
+  RotationSpeed: 180
   PlayerAtackCooldown: 0.5
   PlayerDamage: 15
 --- !u!1 &1228699058

@@ -10,7 +10,8 @@ namespace SpS.MovementSystem
         /// <summary>
         /// Rotate this something
         /// </summary>
-        public void Rotate();
+        /// <param name="deltaTime">the time went since previous call</param>
+        public void Rotate(float deltaTime);
 
         /// <summary>
         /// Stop Rotation this something if it rotates
