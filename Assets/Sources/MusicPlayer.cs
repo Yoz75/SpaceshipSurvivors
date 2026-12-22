@@ -19,6 +19,7 @@ namespace SpS
 
         [Range(0f, 1f)]
         [SerializeField] private float Volume;
+        [SerializeField] private bool PlayOnStart;
 
         private AudioSource MusicSource;
         private Queue<AudioClip> BannedClips = new();
@@ -57,7 +58,12 @@ namespace SpS
             }
 
             MusicSource.volume = Volume;
-            ChangeMusic();
+
+            if(PlayOnStart)
+            {
+                IsPlaying = true;
+                ChangeMusic();
+            }
         }
 
         private void Update()
@@ -80,6 +86,7 @@ namespace SpS
 
             MusicSource.clip = nextClip;
             MusicSource.Play();
+            if(LastClipsLimit < 1) return;
 
             BannedClips.Enqueue(nextClip);
 

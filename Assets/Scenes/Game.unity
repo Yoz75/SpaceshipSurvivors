@@ -2031,7 +2031,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 2b4915f6350ba9d46973225d45f8634a, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.25
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -604672,7 +604672,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -604811,6 +604811,7 @@ MonoBehaviour:
   MusicClips:
   - {fileID: 8300000, guid: fba7327ae1930a84696d19f22a911790, type: 3}
   Volume: 0.05
+  PlayOnStart: 1
 --- !u!1 &2142927972
 GameObject:
   m_ObjectHideFlags: 0
