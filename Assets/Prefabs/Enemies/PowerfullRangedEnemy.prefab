@@ -191,8 +191,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51b28ad7e4589bb4eb002f1fd8f791af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpS.Health
-  MaxValue_: 450
-  Value_: 450
+  MaxValue_: 300
+  Value_: 300
   OnDied_:
     m_PersistentCalls:
       m_Calls:
