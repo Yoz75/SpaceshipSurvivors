@@ -15,11 +15,11 @@ MonoBehaviour:
   Thumbnail: {fileID: 1338766033, guid: 53f5199ded9d5ee4ebc9e3e33cb98814, type: 3}
   Name: Machine Oil
   Rarity: 1
-  Description: Machine Oil for your mechanisms and blasters. Increases speed and
-    fire rate
+  Description: Machine Oil for your mechanisms and blasters. Increases movement speed,
+    rotation speed, and fire rate
   PlayerHorizontalSpeed: 0.1
   PlayerVerticalSpeed: 0.1
-  PlayerRotationSpeed: 0
+  PlayerRotationSpeed: 15
   PlayerDamage: 0
   PlayerAttackCooldownDecrease: 0.075
   PlayerHeal: 0
