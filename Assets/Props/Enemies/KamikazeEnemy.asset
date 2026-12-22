@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpS.EnemyProps
   AttackCooldown: 0.1
   AttackDamage: 20
-  MovementSpeed: 3
+  MovementSpeed: 2.5
