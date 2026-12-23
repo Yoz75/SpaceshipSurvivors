@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6ad3b323874f9f248a3e6a3618c75d45, type: 3}
   m_Name: GameGirlRenderScaleAction
   m_EditorClassIdentifier: Assembly-CSharp::SpS.RenderScaleArtifactAction
-  TargetHeight: 256
+  TargetHeight: 320
