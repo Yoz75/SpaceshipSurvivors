@@ -18,9 +18,9 @@ namespace SpS
                 throw new System.NullReferenceException("URP Asset is null! WE ARE IN FUCKING HDRP??q!??!?!?!?");
             }
 
-            var height = Screen.height;
+            float height = Screen.height;
 
-            var targetScale = TargetHeight / height;
+            float targetScale = TargetHeight / height;
 
             asset.renderScale = targetScale;
         }
