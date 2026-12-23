@@ -16,7 +16,7 @@ MonoBehaviour:
   Name: Game Girl (R)
   Rarity: 0
   Description: The very first space gaming console. Replaces music with chiptune
-    one. Increases movement speed and fire rate.
+    one, makes screen pixelated. Increases movement speed and fire rate.
   PlayerHorizontalSpeed: 0.15
   PlayerVerticalSpeed: 0.15
   PlayerRotationSpeed: 0
@@ -27,3 +27,4 @@ MonoBehaviour:
   Id_: SpS_GameGirl
   Actions:
   - {fileID: 11400000, guid: 7d5c4372945cbd047935c9af2c2cefd4, type: 2}
+  - {fileID: 11400000, guid: 67afd60eb41ab414b91dd4391b095ee2, type: 2}
