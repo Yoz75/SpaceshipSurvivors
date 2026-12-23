@@ -34,9 +34,11 @@ namespace SpS
         {
             ref float horizontalSpeed = ref PlayerCharacteristicsContainer.Instance.HorizontalSpeed;
             ref float verticalSpeed = ref PlayerCharacteristicsContainer.Instance.VerticalSpeed;
+            ref float rotationSpeed = ref PlayerCharacteristicsContainer.Instance.RotationSpeed;
 
             horizontalSpeed += PlayerHorizontalSpeed;
-            verticalSpeed += PlayerRotationSpeed;
+            verticalSpeed += PlayerVerticalSpeed;
+            rotationSpeed += PlayerRotationSpeed;
         }
 
         private void UpdatePlayerHealth()
