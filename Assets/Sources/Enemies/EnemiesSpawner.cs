@@ -75,7 +75,6 @@ namespace SpS
                 SelectedStage = Stages[CurrentStageIndex];
 
                 StageTimer = 0;
-                Debug.Log("New stage!");
             }
         }
 
