@@ -1949,7 +1949,7 @@ MonoBehaviour:
   - Pool: {fileID: 11400000, guid: 483c12f411736484baa1360f3a52f7e6, type: 2}
     MinXPLevel: 0
   - Pool: {fileID: 11400000, guid: e6b952254b76e2c46b9fd214f28b7506, type: 2}
-    MinXPLevel: 1
+    MinXPLevel: 2
 --- !u!114 &890368104
 MonoBehaviour:
   m_ObjectHideFlags: 0

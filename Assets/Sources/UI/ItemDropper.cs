@@ -43,11 +43,23 @@ namespace SpS.UI
 
         public void ChooseRandomItemsForPanels()
         {
-            var poolIndex = PlayerXP.CurrentLevel >= Pools.Length ? Pools.Length - 1 : PlayerXP.CurrentLevel;
+            ItemPool selectedPool = null;
+            int minDifference = int.MaxValue;
+
+            foreach(var pool in Pools)
+            {
+                var difference = PlayerXP.CurrentLevel - pool.MinXPLevel;
+                if(difference < 0) continue;
+
+                if(difference < minDifference)
+                {
+                    selectedPool = pool.Pool;
+                }
+            }
 
             foreach(var panel in Panels)
             {
-                var item = Pools[poolIndex].Pool.SelectRandom();
+                var item = selectedPool.SelectRandom();
                 panel.SetItem(item);
             }
         }
