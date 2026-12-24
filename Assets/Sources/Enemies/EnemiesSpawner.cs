@@ -27,12 +27,16 @@ namespace SpS
         [SerializeField] private Transform Target;
         [SerializeField] private float SpawnRadius;
         [SerializeField] private List<EnemiesStage> Stages;
-        private EnemiesStage SelectedStage;
 
+        private EnemiesStage SelectedStage;
         private bool IsPaused;
+        private float StageTimer;
+        private int CurrentStageIndex;
 
         private void Start()
         {
+            SelectedStage = Stages[0];
+
             GameState.Instance.StateChanged += (state) =>
             {
                 if(state == State.Pause)
@@ -49,8 +53,30 @@ namespace SpS
                 }
             };
 
-            StartCoroutine(StageChangeCoroutine());
             StartCoroutine(SpawnCoroutine());
+        }
+
+        private void Update()
+        {
+            if(IsPaused)
+            {
+                return;
+            }
+
+            if(CurrentStageIndex >= Stages.Count - 1)
+            {
+                return;
+            }
+
+            StageTimer += Time.deltaTime;
+            if(StageTimer >= Stages[CurrentStageIndex].StageTime)
+            {
+                CurrentStageIndex++;
+                SelectedStage = Stages[CurrentStageIndex];
+
+                StageTimer = 0;
+                Debug.Log("New stage!");
+            }
         }
 
         private IEnumerator SpawnCoroutine()
@@ -67,21 +93,6 @@ namespace SpS
                 Vector2 position = center + UnityEngine.Random.onUnitCircle * SpawnRadius;
 
                 enemy.transform.position = position;
-            }
-        }
-
-        private IEnumerator StageChangeCoroutine()
-        {
-            int stageIndex = 0;
-            while(true)
-            {
-                while(IsPaused) yield return null;
-                if(stageIndex >= Stages.Count) stageIndex = 0;
-
-                SelectedStage = Stages[stageIndex];
-                stageIndex++;
-
-                yield return new WaitForSeconds(SelectedStage.StageTime);
             }
         }
     }
