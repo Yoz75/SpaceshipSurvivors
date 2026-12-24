@@ -16,7 +16,7 @@ MonoBehaviour:
   Name: New Blastor
   Rarity: 2
   Description: A new blastor for your spaceship. This one enough to increase your
-    damage by 15 and health by 10
+    damage and health
   PlayerHorizontalSpeed: 0
   PlayerVerticalSpeed: 0
   PlayerRotationSpeed: 0
