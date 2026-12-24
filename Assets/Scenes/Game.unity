@@ -604858,8 +604858,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpS.MusicPlayer
   LastClipsLimit: 0
   MusicClips:
-  - {fileID: 8300000, guid: fba7327ae1930a84696d19f22a911790, type: 3}
-  Volume: 0.05
+  - {fileID: 8300000, guid: dc85230e84123534fa6ec85c3ae256da, type: 3}
+  Volume: 0.25
   PlayOnStart: 1
 --- !u!1 &2142927972
 GameObject:
