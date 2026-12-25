@@ -235,8 +235,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51b28ad7e4589bb4eb002f1fd8f791af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpS.Health
-  MaxValue_: 60
-  Value_: 60
+  MaxValue_: 75
+  Value_: 75
   OnDied_:
     m_PersistentCalls:
       m_Calls:
@@ -313,4 +313,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 307620b798949a64aa28f312f70598d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpS.PrefabCreator
-  Prefab: {fileID: 2465153828764287918, guid: 89e8fbf247b481f49b10ac83c10c9e70, type: 3}
+  Prefab: {fileID: 2465153828764287918, guid: ad9ccff734e73cd43ab30f1617564e36, type: 3}
