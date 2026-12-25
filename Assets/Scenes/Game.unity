@@ -842,7 +842,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Tip: \nMovement: W, S, Q, E\nRotation: A, D\nShoot: LMB"
+  m_text: "Tip: \nMovement: W, S, A, D\nRotation: Mouse\nShoot: LMB"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 429a500077b947b45ad938a4fa755226, type: 2}
   m_sharedMaterial: {fileID: 4932161008425934249, guid: 429a500077b947b45ad938a4fa755226, type: 2}
