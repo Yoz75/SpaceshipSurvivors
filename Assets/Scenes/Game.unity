@@ -3456,25 +3456,29 @@ MonoBehaviour:
     SpawnCooldown: 7.5
     StageTime: 45
   - Enemies:
-    - Weight_: 35
+    - Weight_: 15
       EnemyPrefab: {fileID: 5841290379217031081, guid: 7a35fefd4385a154289208b88b29aae4, type: 3}
     - Weight_: 40
       EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
     - Weight_: 25
       EnemyPrefab: {fileID: 7293539173352176049, guid: 3dbb4abfefa1b884ca5c33ff01ee0505, type: 3}
+    - Weight_: 20
+      EnemyPrefab: {fileID: 5841290379217031081, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
     SpawnCooldown: 5
     StageTime: 45
   - Enemies:
-    - Weight_: 20
+    - Weight_: 10
       EnemyPrefab: {fileID: 3038376974381030966, guid: 4fe8dbaaa492dcf44a70c8be88a566da, type: 3}
-    - Weight_: 35
+    - Weight_: 30
       EnemyPrefab: {fileID: 7293539173352176049, guid: 3dbb4abfefa1b884ca5c33ff01ee0505, type: 3}
     - Weight_: 20
       EnemyPrefab: {fileID: 7293539173352176049, guid: 3b730b2b8638ee544a1bbfe30cd8baa1, type: 3}
-    - Weight_: 20
+    - Weight_: 15
       EnemyPrefab: {fileID: 5841290379217031081, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
     - Weight_: 5
       EnemyPrefab: {fileID: 7293539173352176049, guid: 90495d344704e8b408c068acc3b3a085, type: 3}
+    - Weight_: 20
+      EnemyPrefab: {fileID: 3038376974381030966, guid: 50311d089507e164d82107910ed4ef6f, type: 3}
     SpawnCooldown: 4.5
     StageTime: 45
 --- !u!1 &1620529093

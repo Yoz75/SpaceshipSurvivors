@@ -21,7 +21,7 @@ GameObject:
   - component: {fileID: 2064617009839917537}
   - component: {fileID: 2058335709698419623}
   m_Layer: 8
-  m_Name: PowerfullRangedEnemy
+  m_Name: ChampionRangedEnemy
   m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -91,7 +91,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 9999
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: e85e4998451704c4fa0e2d5fba2afc89, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 716c2623aacf64b4ea7e9535ad693772, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 1

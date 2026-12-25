@@ -1,0 +1,395 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3038376974381030966
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8667506581556000912}
+  - component: {fileID: 4255039053218124416}
+  - component: {fileID: 4132540244020269367}
+  m_Layer: 0
+  m_Name: GroupOfChampionKamikazes
+  m_TagString: Enemy
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8667506581556000912
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3038376974381030966}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.91851, y: 3.4749, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7821693705050098727}
+  - {fileID: 1948986875127093464}
+  - {fileID: 3055104473596937115}
+  - {fileID: 4780212637459264522}
+  - {fileID: 1686582829155943768}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4255039053218124416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3038376974381030966}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccaa83e021e18104584600ec9a816e00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.SequencePlayableAtStart
+  Items:
+  - Event:
+      m_PersistentCalls:
+        m_Calls: []
+    Delay: 60
+  - Event:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 4132540244020269367}
+          m_TargetAssemblyTypeName: SpS.Destroyable, Assembly-CSharp
+          m_MethodName: Destroy
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    Delay: 0
+--- !u!114 &4132540244020269367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3038376974381030966}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c2a4031da416f8478fcbda8aab8c845, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpS.Destroyable
+--- !u!1001 &1371469167502294231
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8667506581556000912}
+    m_Modifications:
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5841290379217031081, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_Name
+      value: ChampionKamikazeEnemy (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+--- !u!4 &1948986875127093464 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+  m_PrefabInstance: {fileID: 1371469167502294231}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2261841551084462423
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8667506581556000912}
+    m_Modifications:
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5841290379217031081, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_Name
+      value: ChampionKamikazeEnemy (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+--- !u!4 &1686582829155943768 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+  m_PrefabInstance: {fileID: 2261841551084462423}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2477463136093169556
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8667506581556000912}
+    m_Modifications:
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5841290379217031081, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_Name
+      value: ChampionKamikazeEnemy (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+--- !u!4 &3055104473596937115 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+  m_PrefabInstance: {fileID: 2477463136093169556}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5355594543394787333
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8667506581556000912}
+    m_Modifications:
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5841290379217031081, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_Name
+      value: ChampionKamikazeEnemy (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+--- !u!4 &4780212637459264522 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+  m_PrefabInstance: {fileID: 5355594543394787333}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7244147986067695656
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8667506581556000912}
+    m_Modifications:
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5841290379217031081, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+      propertyPath: m_Name
+      value: ChampionKamikazeEnemy
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+--- !u!4 &7821693705050098727 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 577690889431196687, guid: 48ff7b8f627a38a4bbf7523ebba14451, type: 3}
+  m_PrefabInstance: {fileID: 7244147986067695656}
+  m_PrefabAsset: {fileID: 0}
